@@ -1,30 +1,37 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Professional Software Engineering Portfolio of Chetanya Gulia — S&AI Open-Source Contributor, Quantitative Developer, and B.Tech CS & AI Student.">
-  <meta name="author" content="Chetanya Gulia">
-  <title>Chetanya Gulia — Software Engineering Portfolio</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300..800;1,9..40,300..800&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chetanya Gulia — S&amp;AI Software Engineering Portfolio</title>
+  <meta
+    name="description"
+    content="Official software engineering portfolio for Chetanya Gulia: B.Tech CSE AIML first-year student at Newton School of Technology. Technical projects, verified credentials, and software engineering background."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500;600;700;800;900&display=swap"
+    rel="stylesheet"
+  />
   <style>
     :root {
-      --bg-primary: #0a0d14;
-      --bg-secondary: #101522;
-      --bg-card: rgba(18, 24, 38, 0.7);
-      --border-color: rgba(255, 255, 255, 0.08);
-      --border-hover: rgba(56, 189, 248, 0.4);
-      --text-main: #f1f5f9;
-      --text-muted: #94a3b8;
-      --accent-blue: #38bdf8;
-      --accent-purple: #a855f7;
-      --accent-emerald: #10b981;
-      --accent-amber: #f59e0b;
-      --font-heading: 'Plus Jakarta Sans', sans-serif;
-      --font-body: 'DM Sans', sans-serif;
-      --font-mono: 'JetBrains Mono', monospace;
+      --bg: #ffffff;
+      --surface: #f9fafb;
+      --ink: #111111;
+      --muted: #4b5563;
+      --yellow: #ffdc00;
+      --orange: #ff4d1a;
+      --blue: #2563eb;
+      --green: #059669;
+      --purple: #7c3aed;
+      --gold-border: #854d0e;
+      --border: 3px solid var(--ink);
+      --border-thin: 2px solid var(--ink);
+      --shadow: 6px 6px 0 var(--ink);
+      --shadow-sm: 4px 4px 0 var(--ink);
+      --shadow-lg: 8px 8px 0 var(--ink);
+      --mono: "DM Mono", ui-monospace, monospace;
     }
 
     * {
@@ -33,835 +40,2511 @@
       padding: 0;
     }
 
+    html {
+      scroll-behavior: smooth;
+    }
+
     body {
-      background-color: var(--bg-primary);
-      color: var(--text-main);
-      font-family: var(--font-body);
-      line-height: 1.65;
-      font-size: 16px;
-      overflow-x: hidden;
-      background-image: 
-        radial-gradient(circle at 10% 10%, rgba(56, 189, 248, 0.06) 0%, transparent 40%),
-        radial-gradient(circle at 90% 20%, rgba(168, 85, 247, 0.06) 0%, transparent 40%),
-        radial-gradient(circle at 50% 80%, rgba(16, 185, 129, 0.04) 0%, transparent 50%);
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
     }
 
-    a {
-      color: var(--accent-blue);
-      text-decoration: none;
-      transition: all 0.2s ease;
+    .container {
+      width: 100%;
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0 24px;
     }
 
-    a:hover {
-      color: #7dd3fc;
-      text-decoration: underline;
-    }
-
+    /* ================= NAVBAR ================= */
     header {
       position: sticky;
       top: 0;
       z-index: 100;
-      background: rgba(10, 13, 20, 0.85);
-      backdrop-filter: blur(12px);
-      border-bottom: 1px solid var(--border-color);
-      padding: 1rem 2rem;
+      background: var(--bg);
+      border-bottom: 3px solid var(--ink);
     }
 
-    .nav-container {
-      max-width: 1200px;
-      margin: 0 auto;
+    .nav-inner {
       display: flex;
+      align-items: center;
       justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 1rem;
+      height: 76px;
     }
 
-    .brand {
-      font-family: var(--font-heading);
-      font-size: 1.25rem;
-      font-weight: 800;
+    .logo {
+      display: inline-block;
+      background: var(--yellow);
+      color: var(--ink);
+      border: 3px solid var(--ink);
+      box-shadow: var(--shadow-sm);
+      padding: 6px 16px;
+      font-size: 1.15rem;
+      font-weight: 900;
       letter-spacing: -0.02em;
-      color: var(--text-main);
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
-    }
-
-    .brand span {
-      background: linear-gradient(135deg, var(--accent-blue), var(--accent-purple));
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-    }
-
-    nav ul {
-      display: flex;
-      list-style: none;
-      gap: 1.5rem;
-      flex-wrap: wrap;
-    }
-
-    nav a {
-      color: var(--text-muted);
-      font-size: 0.9rem;
-      font-weight: 500;
-    }
-
-    nav a:hover {
-      color: var(--text-main);
       text-decoration: none;
+      text-transform: uppercase;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
     }
 
-    main {
-      max-width: 1200px;
-      margin: 0 auto;
-      padding: 3rem 1.5rem 6rem;
+    .logo:hover {
+      transform: translate(2px, 2px);
+      box-shadow: 2px 2px 0 var(--ink);
     }
 
-    .hero {
-      margin-bottom: 4rem;
-      padding: 2.5rem;
-      background: var(--bg-card);
-      border: 1px solid var(--border-color);
-      border-radius: 16px;
-      backdrop-filter: blur(16px);
-      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
-    }
-
-    .badge-row {
+    nav {
       display: flex;
-      gap: 0.75rem;
-      margin-bottom: 1.25rem;
-      flex-wrap: wrap;
-    }
-
-    .badge {
-      display: inline-flex;
       align-items: center;
-      gap: 0.35rem;
-      padding: 0.3rem 0.75rem;
-      border-radius: 9999px;
-      font-size: 0.8rem;
-      font-weight: 600;
-      font-family: var(--font-mono);
-      background: rgba(56, 189, 248, 0.1);
-      color: var(--accent-blue);
-      border: 1px solid rgba(56, 189, 248, 0.25);
+      gap: 22px;
     }
 
-    .badge.green {
-      background: rgba(16, 185, 129, 0.1);
-      color: var(--accent-emerald);
-      border-color: rgba(16, 185, 129, 0.25);
+    nav a.nav-link {
+      color: var(--ink);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.88rem;
+      transition: color 0.15s ease;
+      white-space: nowrap;
+    }
+
+    nav a.nav-link:hover {
+      color: var(--orange);
+    }
+
+    .nav-cta {
+      display: inline-block;
+      background: var(--orange);
+      color: #ffffff;
+      border: 2.5px solid var(--ink);
+      box-shadow: var(--shadow-sm);
+      padding: 8px 16px;
+      font-weight: 800;
+      font-size: 0.85rem;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .nav-cta:hover {
+      transform: translate(2px, 2px);
+      box-shadow: 2px 2px 0 var(--ink);
+    }
+
+    /* ================= HERO ================= */
+    .hero {
+      padding: 72px 0 84px;
+      border-bottom: 3px solid var(--ink);
+      background: var(--surface);
+    }
+
+    .hero-container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 48px;
+    }
+
+    .hero-content {
+      flex: 1 1 60%;
+    }
+
+    .hero-photo-wrap {
+      flex: 0 0 350px;
+      max-width: 100%;
+    }
+
+    .hero-photo-card {
+      background: #ffffff;
+      border: var(--border);
+      box-shadow: var(--shadow-lg);
+      padding: 12px;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .hero-photo-card:hover {
+      transform: translate(-2px, -2px);
+      box-shadow: 10px 10px 0 var(--ink);
+    }
+
+    .hero-photo {
+      width: 100%;
+      aspect-ratio: 4 / 3.3;
+      object-fit: cover;
+      object-position: center 25%;
+      border: 2px solid var(--ink);
+      display: block;
+    }
+
+    .hero-photo-caption {
+      margin-top: 10px;
+      background: var(--yellow);
+      color: var(--ink);
+      border: 2px solid var(--ink);
+      padding: 6px 12px;
+      font-size: 0.74rem;
+      font-weight: 900;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      text-align: center;
+    }
+
+    .hero-badge {
+      display: inline-block;
+      background: var(--yellow);
+      color: var(--ink);
+      border: 2.5px solid var(--ink);
+      box-shadow: var(--shadow-sm);
+      padding: 6px 14px;
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 24px;
     }
 
     .hero h1 {
-      font-family: var(--font-heading);
-      font-size: 2.75rem;
-      font-weight: 800;
+      font-size: clamp(2.3rem, 4.8vw, 3.8rem);
+      font-weight: 900;
+      line-height: 1.08;
       letter-spacing: -0.03em;
-      margin-bottom: 0.75rem;
+      text-transform: uppercase;
+      margin-bottom: 20px;
     }
 
-    .hero p.lead {
-      font-size: 1.15rem;
-      color: var(--text-muted);
-      margin-bottom: 1.5rem;
-      max-width: 850px;
+    .name-highlight {
+      position: relative;
+      display: inline-block;
+      z-index: 1;
     }
 
-    section {
-      margin-bottom: 4.5rem;
-      scroll-margin-top: 5rem;
+    .name-highlight::after {
+      content: "";
+      position: absolute;
+      left: -4px;
+      right: -4px;
+      bottom: 4px;
+      height: 0.34em;
+      background: var(--yellow);
+      z-index: -1;
     }
 
-    .section-header {
-      display: flex;
-      align-items: baseline;
-      gap: 1rem;
-      margin-bottom: 2rem;
-      border-bottom: 1px solid var(--border-color);
-      padding-bottom: 0.75rem;
+    .hero-intro {
+      max-width: 640px;
+      font-size: 1.08rem;
+      color: var(--muted);
+      margin-bottom: 30px;
+      line-height: 1.65;
     }
 
-    .section-header h2 {
-      font-family: var(--font-heading);
-      font-size: 1.85rem;
+    .hero-intro strong {
+      color: var(--ink);
       font-weight: 700;
-      letter-spacing: -0.02em;
     }
 
-    .section-header span.marks {
-      font-family: var(--font-mono);
-      font-size: 0.85rem;
-      color: var(--accent-purple);
-      background: rgba(168, 85, 247, 0.1);
-      padding: 0.2rem 0.6rem;
-      border-radius: 4px;
-      border: 1px solid rgba(168, 85, 247, 0.25);
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 22px;
+      font-size: 0.82rem;
+      font-weight: 800;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      text-decoration: none;
+      border: 3px solid var(--ink);
+      box-shadow: 4px 4px 0 var(--ink);
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .btn:hover {
+      transform: translate(2px, 2px);
+      box-shadow: 2px 2px 0 var(--ink);
+    }
+
+    .btn-orange {
+      background: var(--orange);
+      color: #ffffff;
+    }
+
+    .btn-yellow {
+      background: var(--yellow);
+      color: var(--ink);
+    }
+
+    .btn-black {
+      background: var(--ink);
+      color: #ffffff;
+    }
+
+    /* ================= SECTION COMMON ================= */
+    .section {
+      padding: 84px 0;
+      border-bottom: 3px solid var(--ink);
+    }
+
+    .eyebrow {
+      font-size: 0.82rem;
+      font-weight: 900;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--orange);
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .rubric-tag {
+      background: var(--ink);
+      color: #ffffff;
+      padding: 2px 8px;
+      font-size: 0.68rem;
+      font-weight: 800;
+      border-radius: 2px;
+      letter-spacing: 0.04em;
+    }
+
+    .section-title {
+      font-size: clamp(1.9rem, 3.6vw, 2.6rem);
+      font-weight: 900;
+      letter-spacing: -0.025em;
+      text-transform: uppercase;
+      line-height: 1.12;
+      margin-bottom: 12px;
+    }
+
+    .section-sub {
+      font-size: 1.02rem;
+      color: var(--muted);
+      margin-bottom: 40px;
+      max-width: 760px;
+      line-height: 1.6;
+    }
+
+    /* ================= 01. ABOUT ME ================= */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 32px;
     }
 
     .card {
-      background: var(--bg-card);
-      border: 1px solid var(--border-color);
-      border-radius: 12px;
-      padding: 1.75rem;
-      backdrop-filter: blur(12px);
-      transition: border-color 0.2s ease, transform 0.2s ease;
+      background: #ffffff;
+      border: var(--border);
+      box-shadow: var(--shadow);
+      padding: 34px;
     }
 
-    .card:hover {
-      border-color: var(--border-hover);
-    }
-
-    .grid-2 {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-      gap: 1.5rem;
-    }
-
-    .grid-3 {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 1.25rem;
-    }
-
-    /* Skills styling */
-    .skill-category h3 {
-      font-family: var(--font-heading);
+    .card h3 {
       font-size: 1.15rem;
-      margin-bottom: 1rem;
-      color: var(--accent-blue);
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: -0.01em;
+      margin-bottom: 18px;
     }
 
-    .skill-list {
+    .about-statement {
+      font-size: 1.04rem;
+      color: var(--ink);
+      line-height: 1.75;
+      margin-bottom: 16px;
+    }
+
+    .about-statement strong {
+      color: var(--ink);
+      font-weight: 800;
+      background: #fff3a8;
+      padding: 1px 4px;
+      border-bottom: 2px solid var(--ink);
+    }
+
+    .objective-box {
+      margin-top: 22px;
+      padding: 18px;
+      background: var(--surface);
+      border-left: 5px solid var(--blue);
+      border-top: 2px solid var(--ink);
+      border-right: 2px solid var(--ink);
+      border-bottom: 2px solid var(--ink);
+    }
+
+    .objective-title {
+      font-size: 0.78rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      color: var(--blue);
+      letter-spacing: 0.05em;
+      margin-bottom: 6px;
+    }
+
+    .objective-text {
+      font-size: 0.94rem;
+      color: var(--ink);
+      font-weight: 600;
+      line-height: 1.55;
+    }
+
+    .fact-list {
       list-style: none;
     }
 
-    .skill-list li {
-      margin-bottom: 0.85rem;
-      font-size: 0.95rem;
-      line-height: 1.5;
+    .fact-item {
+      padding: 13px 0;
+      border-bottom: 1.5px dashed #d1d5db;
+      font-size: 0.94rem;
+      color: var(--ink);
     }
 
-    .skill-list li strong {
-      color: var(--text-main);
+    .fact-item:first-child {
+      padding-top: 4px;
     }
 
-    .skill-link {
-      display: inline-block;
-      margin-top: 0.2rem;
-      font-family: var(--font-mono);
-      font-size: 0.8rem;
-    }
-
-    /* Table styling for PRs */
-    .table-container {
-      overflow-x: auto;
-      border: 1px solid var(--border-color);
-      border-radius: 12px;
-      background: var(--bg-card);
-      backdrop-filter: blur(12px);
-    }
-
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      text-align: left;
-      font-size: 0.92rem;
-    }
-
-    th, td {
-      padding: 1rem 1.25rem;
-      border-bottom: 1px solid var(--border-color);
-      vertical-align: top;
-    }
-
-    th {
-      background: rgba(255, 255, 255, 0.03);
-      font-family: var(--font-heading);
-      font-weight: 600;
-      color: var(--text-muted);
-      font-size: 0.85rem;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-    }
-
-    tr:last-child td {
+    .fact-item:last-child {
       border-bottom: none;
+      padding-bottom: 0;
     }
 
-    tr:hover td {
-      background: rgba(255, 255, 255, 0.02);
+    .fact-item strong {
+      display: inline-block;
+      width: 140px;
+      font-weight: 800;
     }
 
-    .pr-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.35rem;
-      font-family: var(--font-mono);
-      font-size: 0.78rem;
-      padding: 0.2rem 0.55rem;
-      background: rgba(168, 85, 247, 0.15);
-      color: #c084fc;
-      border: 1px solid rgba(168, 85, 247, 0.3);
-      border-radius: 9999px;
-      white-space: nowrap;
-      margin-top: 0.35rem;
+    /* ================= 02. SKILLS ================= */
+    .skills-category-group {
+      margin-bottom: 34px;
     }
 
-    /* Projects styling */
-    .project-card {
+    .skills-category-title {
+      font-size: 1.05rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+      margin-bottom: 16px;
+      padding-bottom: 8px;
+      border-bottom: 2.5px solid var(--ink);
       display: flex;
-      flex-direction: column;
+      align-items: center;
       justify-content: space-between;
     }
 
-    .project-card h3 {
-      font-family: var(--font-heading);
-      font-size: 1.4rem;
-      margin-bottom: 0.75rem;
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 20px;
     }
 
-    .project-card .tech-stack {
+    .skill-box {
+      background: #ffffff;
+      border: var(--border);
+      box-shadow: var(--shadow-sm);
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .skill-box:hover {
+      transform: translate(-2px, -2px);
+      box-shadow: 6px 6px 0 var(--ink);
+    }
+
+    .skill-box-top {
+      margin-bottom: 14px;
+    }
+
+    .skill-badge {
+      display: inline-block;
+      font-size: 0.68rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 3px 8px;
+      border: 1.5px solid var(--ink);
+      margin-bottom: 10px;
+    }
+
+    .skill-badge.lang { background: #fef08a; color: var(--ink); }
+    .skill-badge.fw   { background: #bfdbfe; color: var(--ink); }
+    .skill-badge.tool { background: #bbf7d0; color: var(--ink); }
+
+    .skill-name {
+      font-size: 1.12rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+      color: var(--ink);
+    }
+
+    .skill-desc {
+      font-size: 0.88rem;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    .skill-proof-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.78rem;
+      font-weight: 800;
+      color: var(--blue);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      padding-top: 12px;
+      border-top: 1.5px dashed #e5e7eb;
+      transition: color 0.15s ease;
+    }
+
+    .skill-proof-link:hover {
+      color: var(--orange);
+    }
+
+    /* ================= 03. S&AI CONTRIBUTIONS ================= */
+    .sai-intro-box {
+      background: #ffffff;
+      border: var(--border);
+      box-shadow: var(--shadow);
+      padding: 28px;
+      margin-bottom: 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .sai-intro-text h3 {
+      font-size: 1.25rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+
+    .sai-intro-text p {
+      color: var(--muted);
+      font-size: 0.95rem;
+      max-width: 680px;
+    }
+
+    .sai-repo-link {
+      display: inline-block;
+      background: var(--yellow);
+      color: var(--ink);
+      border: 2.5px solid var(--ink);
+      box-shadow: 4px 4px 0 var(--ink);
+      padding: 12px 20px;
+      font-size: 0.84rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      text-decoration: none;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .sai-repo-link:hover {
+      transform: translate(2px, 2px);
+      box-shadow: 2px 2px 0 var(--ink);
+    }
+
+    .sai-status-card {
+      background: #ffffff;
+      border: var(--border);
+      box-shadow: var(--shadow);
+      padding: 30px;
+      margin-top: 20px;
+    }
+
+    .sai-status-card h4 {
+      font-size: 1.15rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    .sai-status-card p {
+      color: var(--muted);
+      font-size: 0.95rem;
+      line-height: 1.6;
+      margin-bottom: 18px;
+    }
+
+    .sai-fields-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-top: 16px;
+    }
+
+    .sai-field-item {
+      background: var(--surface);
+      border: 1.5px solid var(--ink);
+      padding: 14px;
+    }
+
+    .sai-field-label {
+      font-size: 0.72rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      color: var(--orange);
+      margin-bottom: 4px;
+    }
+
+    .sai-field-desc {
+      font-size: 0.85rem;
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    /* ================= 04. PROJECTS ================= */
+    .projects-container {
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+    }
+
+    .project-card {
+      background: #ffffff;
+      border: var(--border);
+      box-shadow: var(--shadow-lg);
+      padding: 38px;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .project-card:hover {
+      transform: translate(-2px, -2px);
+      box-shadow: 10px 10px 0 var(--ink);
+    }
+
+    .project-card-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-bottom: 22px;
+      padding-bottom: 18px;
+      border-bottom: 2.5px solid var(--ink);
+    }
+
+    .project-title-group h3 {
+      font-size: clamp(1.4rem, 2.8vw, 1.85rem);
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: -0.015em;
+      line-height: 1.15;
+      margin-bottom: 8px;
+    }
+
+    .project-tagline {
+      font-size: 0.98rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .project-links-row {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .project-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 10px 18px;
+      font-size: 0.8rem;
+      font-weight: 800;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      text-decoration: none;
+      border: 2.5px solid var(--ink);
+      box-shadow: 3px 3px 0 var(--ink);
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .project-btn:hover {
+      transform: translate(1px, 1px);
+      box-shadow: 2px 2px 0 var(--ink);
+    }
+
+    .project-btn.btn-live {
+      background: var(--yellow);
+      color: var(--ink);
+    }
+
+    .project-btn.btn-github {
+      background: var(--ink);
+      color: #ffffff;
+    }
+
+    .project-details-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      margin-bottom: 24px;
+    }
+
+    .project-detail-box {
+      background: var(--surface);
+      border: 2px solid var(--ink);
+      padding: 22px;
+    }
+
+    .project-detail-label {
+      font-size: 0.74rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 10px;
+      color: var(--orange);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .project-detail-text {
+      font-size: 0.92rem;
+      color: var(--ink);
+      line-height: 1.6;
+    }
+
+    .project-tech-bar {
+      margin-top: 18px;
+      padding-top: 18px;
+      border-top: 1.5px dashed #d1d5db;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .tech-badges-list {
       display: flex;
       flex-wrap: wrap;
-      gap: 0.5rem;
-      margin: 1.25rem 0;
+      gap: 8px;
     }
 
     .tech-pill {
-      font-family: var(--font-mono);
-      font-size: 0.78rem;
-      padding: 0.25rem 0.6rem;
-      background: rgba(255, 255, 255, 0.05);
-      border: 1px solid var(--border-color);
-      border-radius: 6px;
-      color: var(--text-muted);
+      background: #ffffff;
+      border: 1.5px solid var(--ink);
+      padding: 4px 10px;
+      font-family: var(--mono);
+      font-size: 0.74rem;
+      font-weight: 700;
     }
 
-    .project-field {
-      margin-bottom: 0.9rem;
-    }
-
-    .project-field strong {
-      color: var(--text-main);
-      display: block;
-      font-size: 0.88rem;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-      margin-bottom: 0.25rem;
-      font-family: var(--font-heading);
-    }
-
-    /* Education & Achievements */
-    .timeline-item {
-      position: relative;
-      padding-left: 2rem;
-      margin-bottom: 2rem;
-      border-left: 2px solid rgba(56, 189, 248, 0.3);
-    }
-
-    .timeline-item::before {
-      content: '';
-      position: absolute;
-      left: -6px;
-      top: 4px;
-      width: 10px;
-      height: 10px;
-      border-radius: 50%;
-      background: var(--accent-blue);
-      box-shadow: 0 0 10px var(--accent-blue);
-    }
-
-    .timeline-date {
-      font-family: var(--font-mono);
+    .individual-role-tag {
       font-size: 0.82rem;
-      color: var(--accent-blue);
-      margin-bottom: 0.25rem;
+      font-weight: 800;
+      background: #fef3c7;
+      border: 1.5px solid var(--ink);
+      padding: 4px 10px;
+      color: #78350f;
     }
 
-    /* Contact Links */
-    .contact-grid {
+    /* ================= 05. EDUCATION & ACHIEVEMENTS ================= */
+    .edu-block {
+      background: #ffffff;
+      border: var(--border);
+      box-shadow: var(--shadow);
+      padding: 32px;
+      margin-bottom: 38px;
+    }
+
+    .edu-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 18px;
+      padding-bottom: 16px;
+      border-bottom: 2px solid var(--ink);
+    }
+
+    .edu-title-group h3 {
+      font-size: 1.35rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      line-height: 1.2;
+      margin-bottom: 4px;
+    }
+
+    .edu-institution {
+      font-size: 1.02rem;
+      color: var(--muted);
+      font-weight: 700;
+    }
+
+    .edu-timeline-badge {
+      display: inline-block;
+      background: var(--yellow);
+      color: var(--ink);
+      border: 2px solid var(--ink);
+      box-shadow: 2px 2px 0 var(--ink);
+      padding: 4px 12px;
+      font-size: 0.8rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      font-family: var(--mono);
+    }
+
+    .edu-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 1.25rem;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
     }
 
-    .contact-card {
+    .edu-info-item {
+      background: var(--surface);
+      border: 1.5px solid var(--ink);
+      padding: 14px;
+    }
+
+    .edu-info-label {
+      font-size: 0.7rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+
+    .edu-info-val {
+      font-size: 0.92rem;
+      font-weight: 800;
+      color: var(--ink);
+    }
+
+    .achievements-heading {
+      font-size: 1.15rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      margin-bottom: 22px;
       display: flex;
       align-items: center;
-      gap: 1rem;
-      padding: 1.5rem;
-      background: var(--bg-card);
-      border: 1px solid var(--border-color);
-      border-radius: 12px;
-      transition: all 0.2s ease;
+      gap: 8px;
     }
 
-    .contact-card:hover {
-      border-color: var(--border-hover);
+    .achievements-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .achievement-card {
+      background: #ffffff;
+      border: var(--border);
+      box-shadow: var(--shadow);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .achievement-card:hover {
+      transform: translate(-2px, -2px);
+      box-shadow: 8px 8px 0 var(--ink);
+    }
+
+    .ach-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 14px;
+    }
+
+    .ach-year {
+      font-size: 0.92rem;
+      font-weight: 800;
+      font-family: var(--mono);
+      color: var(--ink);
+    }
+
+    .ach-badge {
+      display: inline-block;
+      font-size: 0.66rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 3px 8px;
+      border: 2px solid var(--ink);
+    }
+
+    .badge-orange { background: var(--orange); color: #ffffff; }
+    .badge-blue   { background: var(--blue); color: #ffffff; }
+    .badge-yellow { background: var(--yellow); color: var(--ink); }
+    .badge-green  { background: var(--green); color: #ffffff; }
+    .badge-purple { background: var(--purple); color: #ffffff; }
+
+    .cert-thumb-wrap {
+      margin-bottom: 14px;
+      position: relative;
+      cursor: pointer;
+      overflow: hidden;
+      border: 2px solid var(--ink);
+      background: #f8fafc;
+      transition: transform 0.15s ease;
+    }
+
+    .cert-thumb-wrap:hover {
       transform: translateY(-2px);
     }
 
-    .contact-icon {
-      width: 44px;
-      height: 44px;
-      border-radius: 10px;
+    .cert-thumb {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.2s ease;
+    }
+
+    .cert-thumb-wrap:hover .cert-thumb {
+      transform: scale(1.02);
+    }
+
+    .cert-overlay-pill {
+      position: absolute;
+      bottom: 6px;
+      right: 6px;
+      background: rgba(17, 17, 17, 0.9);
+      color: #ffffff;
+      font-size: 0.64rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 2px 7px;
+      border: 1px solid #ffffff;
+    }
+
+    .achievement-card h4 {
+      font-size: 1.02rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      line-height: 1.3;
+      margin-bottom: 10px;
+    }
+
+    .achievement-card p {
+      color: var(--muted);
+      font-size: 0.88rem;
+      line-height: 1.55;
+    }
+
+    .cert-meta-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1.5px dashed #e5e7eb;
+    }
+
+    .cert-verify-link {
+      font-size: 0.74rem;
+      font-weight: 800;
+      color: var(--blue);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .cert-view-btn {
+      background: var(--yellow);
+      color: var(--ink);
+      border: 2px solid var(--ink);
+      padding: 4px 10px;
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      cursor: pointer;
+      box-shadow: 2px 2px 0 var(--ink);
+      transition: transform 0.1s ease, box-shadow 0.1s ease;
+    }
+
+    .cert-view-btn:hover {
+      transform: translate(1px, 1px);
+      box-shadow: 1px 1px 0 var(--ink);
+    }
+
+    /* ================= 06. CONTACT ================= */
+    .contact-section {
+      background: var(--ink);
+      color: #ffffff;
+      padding: 88px 0 0;
+    }
+
+    .contact-section .eyebrow {
+      color: var(--yellow);
+    }
+
+    .contact-section .section-title {
+      color: #ffffff;
+    }
+
+    .contact-section .section-sub {
+      color: #9ca3af;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 22px;
+    }
+
+    .contact-card {
+      display: block;
+      background: #1a1a1a;
+      border: 2.5px solid #ffffff;
+      box-shadow: 5px 5px 0 #ffffff;
+      padding: 24px 20px;
+      text-decoration: none;
+      color: #ffffff;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .contact-card:hover {
+      transform: translate(2px, 2px);
+      box-shadow: 3px 3px 0 #ffffff;
+    }
+
+    .contact-label {
+      display: block;
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--yellow);
+      margin-bottom: 8px;
+    }
+
+    .contact-value {
+      display: block;
+      font-size: 0.94rem;
+      font-weight: 800;
+      color: #ffffff;
+      word-break: break-word;
+    }
+
+    .contact-subtext {
+      display: block;
+      margin-top: 6px;
+      font-size: 0.72rem;
+      color: #9ca3af;
+    }
+
+    .footer-bar {
+      margin-top: 80px;
+      border-top: 1px solid #2d2d2d;
+      padding: 26px 0;
+    }
+
+    .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      color: #9ca3af;
+      font-size: 0.85rem;
+    }
+
+    .footer-right {
+      font-weight: 600;
+    }
+
+    /* ================= CERTIFICATE MODAL DIALOG ================= */
+    dialog.cert-dialog {
+      position: fixed;
+      inset: 0;
+      margin: auto;
+      max-width: 920px;
+      width: 92vw;
+      max-height: 90vh;
+      border: var(--border);
+      box-shadow: 10px 10px 0 var(--ink);
+      background: #ffffff;
+      padding: 0;
+      overflow: hidden;
+      z-index: 1000;
+    }
+
+    dialog.cert-dialog::backdrop {
+      background: rgba(0, 0, 0, 0.7);
+      backdrop-filter: blur(4px);
+    }
+
+    .dialog-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px 20px;
+      background: var(--bg);
+      border-bottom: 2.5px solid var(--ink);
+    }
+
+    .dialog-title {
+      font-size: 1.02rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: -0.01em;
+      color: var(--ink);
+    }
+
+    .dialog-close {
+      background: var(--orange);
+      color: #ffffff;
+      border: 2px solid var(--ink);
+      box-shadow: 2px 2px 0 var(--ink);
+      font-size: 1.1rem;
+      font-weight: 900;
+      line-height: 1;
+      width: 32px;
+      height: 32px;
+      cursor: pointer;
       display: flex;
       align-items: center;
       justify-content: center;
-      background: rgba(56, 189, 248, 0.1);
-      color: var(--accent-blue);
-      font-size: 1.25rem;
     }
 
-    footer {
-      border-top: 1px solid var(--border-color);
-      padding: 2.5rem 1.5rem;
-      text-align: center;
-      color: var(--text-muted);
-      font-size: 0.9rem;
+    .dialog-body {
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      max-height: calc(90vh - 70px);
+      overflow-y: auto;
+      background: #fafafa;
     }
 
-    @media (max-width: 768px) {
-      .hero h1 { font-size: 2rem; }
-      th, td { padding: 0.75rem; }
+    .dialog-img {
+      max-width: 100%;
+      max-height: 68vh;
+      object-fit: contain;
+      border: 2px solid var(--ink);
+      box-shadow: 4px 4px 0 var(--ink);
+      background: #ffffff;
+    }
+
+    /* ================= RESPONSIVE ================= */
+    @media (max-width: 960px) {
+      .hero-container {
+        flex-direction: column-reverse;
+        align-items: flex-start;
+        gap: 36px;
+      }
+      .hero-photo-wrap {
+        width: 100%;
+        max-width: 350px;
+      }
+      .about-grid,
+      .project-details-grid {
+        grid-template-columns: 1fr;
+      }
+      .achievements-grid,
+      .edu-grid,
+      .sai-fields-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .contact-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 640px) {
+      nav a.nav-link {
+        display: none;
+      }
+      .achievements-grid,
+      .edu-grid,
+      .sai-fields-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+      .hero {
+        padding: 56px 0 64px;
+      }
+      .section {
+        padding: 60px 0;
+      }
+    }
+    /* ================= SPATIAL ASSEMBLY ANIMATION SUPPORT ================= */
+    html,
+    body,
+    .hero,
+    .section,
+    .contact-section {
+      overflow-x: clip;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      dialog.cert-dialog {
+        opacity: 0;
+        transform: translate3d(0, 24px, 0) scale(0.94);
+        transition:
+          opacity 0.32s cubic-bezier(0.22, 1.24, 0.36, 1),
+          transform 0.38s cubic-bezier(0.22, 1.24, 0.36, 1),
+          display 0.38s allow-discrete,
+          overlay 0.38s allow-discrete;
+      }
+
+      dialog.cert-dialog[open] {
+        opacity: 1;
+        transform: translate3d(0, 0, 0) scale(1);
+      }
+
+      @starting-style {
+        dialog.cert-dialog[open] {
+          opacity: 0;
+          transform: translate3d(0, 28px, 0) scale(0.92);
+        }
+      }
+
+      dialog.cert-dialog::backdrop {
+        opacity: 0;
+        transition:
+          opacity 0.3s ease,
+          display 0.3s allow-discrete,
+          overlay 0.3s allow-discrete;
+      }
+
+      dialog.cert-dialog[open]::backdrop {
+        opacity: 1;
+      }
+
+      @starting-style {
+        dialog.cert-dialog[open]::backdrop {
+          opacity: 0;
+        }
+      }
     }
   </style>
 </head>
 <body>
 
+  <!-- NAVBAR -->
   <header>
-    <div class="nav-container">
-      <div class="brand">
-        <span>Chetanya Gulia</span> · Portfolio
-      </div>
+    <div class="container nav-inner">
+      <a href="#" class="logo">CHETANYA.</a>
       <nav>
-        <ul>
-          <li><a href="#about">About</a></li>
-          <li><a href="#skills">Skills</a></li>
-          <li><a href="#contributions">S&AI Contributions</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#education">Education</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#contributions" class="nav-link">S&amp;AI Contributions</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#education-achievements" class="nav-link">Education &amp; Achievements</a>
+        <a href="#contact" class="nav-cta">Contact</a>
       </nav>
     </div>
   </header>
 
-  <main>
-    <!-- HERO SECTION -->
-    <div class="hero">
-      <div class="badge-row">
-        <span class="badge green">● URN: E26B07F0651</span>
-        <span class="badge">● S-AI-Projects Verified</span>
-        <span class="badge">● Class of 2028</span>
-      </div>
-      <h1>Chetanya Gulia</h1>
-      <p class="lead">Software Engineering & Quantitative Systems Developer pursuing B.Tech in CS & AI at Newton School of Technology (in partnership with ADYPU, Pune). Contributing maintainer to the official S&AI open-source repositories.</p>
-    </div>
-
-    <!-- SECTION 1: ABOUT ME -->
-    <section id="about">
-      <div class="section-header">
-        <h2>1. About Me</h2>
-        <span class="marks">Weight: 1.0 Mark</span>
-      </div>
-      <div class="card">
-        <p style="font-size: 1.1rem; line-height: 1.8;">
-          I am a first-year undergraduate student pursuing a Bachelor of Technology (B.Tech) in Computer Science &amp; Artificial Intelligence at Newton School of Technology (in partnership with Ajeenkya DY Patil University, Pune). My core technical competencies focus on quantitative systems engineering, high-performance systems development in C++ and Python, domain-specific filter engines (jq), and agentic LLM pipeline architectures. I am actively seeking Quantitative Developer and Systems Software Engineering internships where I can apply rigorous mathematical modeling, deterministic financial computation, and scalable open-source infrastructure engineering.
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-container">
+      <div class="hero-content">
+        <span class="hero-badge">1ST YEAR &bull; B.TECH CSE AIML &bull; NEWTON SCHOOL OF TECHNOLOGY</span>
+        <h1>
+          HEY, I'M <span class="name-highlight">CHETANYA GULIA</span>.
+        </h1>
+        <p class="hero-intro">
+          First-year <strong>B.Tech CSE AIML</strong> student at <strong>Newton School of Technology</strong>. 
+          Focusing on algorithmic problem solving, software systems architecture, generative AI tooling, 
+          and production web applications.
         </p>
-      </div>
-    </section>
-
-    <!-- SECTION 2: SKILLS -->
-    <section id="skills">
-      <div class="section-header">
-        <h2>2. Technical Skills</h2>
-        <span class="marks">Weight: 1.5 Marks</span>
-      </div>
-      <div class="grid-2">
-        
-        <!-- Category 1 -->
-        <div class="card skill-category">
-          <h3>Languages & Query Systems</h3>
-          <ul class="skill-list">
-            <li>
-              <strong>jq (Domain-Specific Language)</strong>: Stream filtering, recursive generators, and Cartesian calculations.<br>
-              <a class="skill-link" href="https://github.com/S-AI-Projects/jq/pull/64" target="_blank">↳ Code Proof: PR #64 (Two-Bucket)</a> · 
-              <a class="skill-link" href="https://github.com/S-AI-Projects/jq/pull/63" target="_blank">PR #63 (Atbash)</a>
-            </li>
-            <li>
-              <strong>Python 3</strong>: Test harnesses, TAP assertion suites, AST mutation validation, and sandboxing.<br>
-              <a class="skill-link" href="https://github.com/S-AI-Projects/jq/pull/62" target="_blank">↳ Code Proof: PR #62 (check.py)</a> · 
-              <a class="skill-link" href="https://github.com/S-AI-Projects/jq/pull/71" target="_blank">PR #71 (Runner)</a>
-            </li>
-            <li>
-              <strong>TypeScript</strong>: Strict type systems, state management, and real-time financial models.<br>
-              <a class="skill-link" href="https://github.com/chetanyagulia05-ops/quantpilot/blob/main/src/App.tsx" target="_blank">↳ Code Proof: QuantPilot App.tsx</a>
-            </li>
-            <li>
-              <strong>JavaScript (ES2024)</strong>: Client-side vector tokenization, Web Workers, and Canvas API.<br>
-              <a class="skill-link" href="https://github.com/chetanyagulia05-ops/tokenizer-playground/blob/main/index.html" target="_blank">↳ Code Proof: Tokenizer Playground</a>
-            </li>
-            <li>
-              <strong>POSIX Shell / Bash</strong>: Repository automation, exercise validators, and pipeline scripts.<br>
-              <a class="skill-link" href="https://github.com/S-AI-Projects/jq/pull/62" target="_blank">↳ Code Proof: validate_one_exercise Runner</a>
-            </li>
-          </ul>
-        </div>
-
-        <!-- Category 2 -->
-        <div class="card skill-category">
-          <h3>Frameworks & Frontend Technologies</h3>
-          <ul class="skill-list">
-            <li>
-              <strong>React 19 &amp; Vite</strong>: Virtual DOM architecture, modular hooks, and zero-latency HMR packaging.<br>
-              <a class="skill-link" href="https://github.com/chetanyagulia05-ops/quantpilot/blob/main/src/components/layout/AppLayout.tsx" target="_blank">↳ Code Proof: QuantPilot AppLayout.tsx</a>
-            </li>
-            <li>
-              <strong>Tailwind CSS v4</strong>: Utility design systems, responsive layouts, and CSS variable themes.<br>
-              <a class="skill-link" href="https://github.com/chetanyagulia05-ops/quantpilot/blob/main/src/index.css" target="_blank">↳ Code Proof: QuantPilot index.css</a>
-            </li>
-            <li>
-              <strong>Recharts Visualization</strong>: Multi-pane candlestick charts, volume histograms, and technical indicators.<br>
-              <a class="skill-link" href="https://github.com/chetanyagulia05-ops/quantpilot/blob/main/src/components/chart/CandlestickChart.tsx" target="_blank">↳ Code Proof: QuantPilot CandlestickChart.tsx</a>
-            </li>
-            <li>
-              <strong>Google Gemini API</strong>: Structured prompt pipelines, trade journal synthesis, and risk assessment.<br>
-              <a class="skill-link" href="https://github.com/chetanyagulia05-ops/quantpilot/blob/main/src/pages/AIAssistant.tsx" target="_blank">↳ Code Proof: QuantPilot AIAssistant.tsx</a>
-            </li>
-          </ul>
-        </div>
-
-        <!-- Category 3 -->
-        <div class="card skill-category">
-          <h3>Databases & Cloud Architecture</h3>
-          <ul class="skill-list">
-            <li>
-              <strong>Supabase &amp; PostgreSQL</strong>: Relational schema design, database migrations, and Row-Level Security (RLS).<br>
-              <a class="skill-link" href="https://github.com/chetanyagulia05-ops/quantpilot#readme" target="_blank">↳ Architecture Proof: QuantPilot RLS Schema</a>
-            </li>
-            <li>
-              <strong>GitHub Pages &amp; CDN</strong>: Zero-config static asset deployment, edge caching, and DNS mapping.<br>
-              <a class="skill-link" href="https://github.com/chetanyagulia05-ops/chetanyagulia05-ops.github.io" target="_blank">↳ Deployment Proof: chetanyagulia05-ops.github.io</a>
-            </li>
-          </ul>
-        </div>
-
-        <!-- Category 4 -->
-        <div class="card skill-category">
-          <h3>Developer Tools & Quality Engineering</h3>
-          <ul class="skill-list">
-            <li>
-              <strong>Git &amp; GitHub CLI (gh)</strong>: Multi-remote fork synchronization, branch isolation, and automated PR lifecycles.<br>
-              <a class="skill-link" href="https://github.com/S-AI-Projects/jq/pulls?q=is%3Apr+author%3Achetanyagulia05-ops" target="_blank">↳ Workflow Proof: 10 Course Pull Requests</a>
-            </li>
-            <li>
-              <strong>TAP &amp; Unittest Automation</strong>: Test assertion pipelines, mock isolation, and regression verification.<br>
-              <a class="skill-link" href="https://github.com/S-AI-Projects/jq/pull/71" target="_blank">↳ Test Proof: PR #71 Isolated Runner</a>
-            </li>
-            <li>
-              <strong>TOML &amp; JSON Specification</strong>: Canonical test case schemas, metadata validation, and Exercism track configs.<br>
-              <a class="skill-link" href="https://github.com/S-AI-Projects/jq/pull/62" target="_blank">↳ Schema Proof: PR #62 tests.toml</a>
-            </li>
-          </ul>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- SECTION 3: S&AI OPEN-SOURCE CONTRIBUTIONS -->
-    <section id="contributions">
-      <div class="section-header">
-        <h2>3. S&amp;AI Open-Source Contributions</h2>
-        <span class="marks">Weight: 3.0 Marks</span>
-      </div>
-
-      <div class="card" style="margin-bottom: 1.5rem;">
-        <p><strong>Assigned Coursework Repository:</strong> <a href="https://github.com/S-AI-Projects/jq" target="_blank">S-AI-Projects/jq</a> &nbsp;|&nbsp; 
-           <strong>Student Working Fork:</strong> <a href="https://github.com/chetanyagulia05-ops/jq" target="_blank">chetanyagulia05-ops/jq</a> &nbsp;|&nbsp; 
-           <strong>Author Filter:</strong> <a href="https://github.com/S-AI-Projects/jq/pulls?q=is%3Apr+author%3Achetanyagulia05-ops" target="_blank">10 Verified Pull Requests</a></p>
-      </div>
-
-      <div class="table-container">
-        <table>
-          <thead>
-            <tr>
-              <th>Task ID &amp; Issue</th>
-              <th>Pull Request</th>
-              <th>Modified Files &amp; Changes</th>
-              <th>Technical Rationale</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><strong>R07-T031</strong><br><a href="https://github.com/S-AI-Projects/jq/issues/4" target="_blank">Issue #4</a></td>
-              <td><a href="https://github.com/S-AI-Projects/jq/pull/62" target="_blank">PR #62</a><br><span class="pr-badge">🟣 6 tasks done</span></td>
-              <td><code>exercises/practice/flatten-array/.meta/tests.toml</code><br><code>docs/maintenance/flatten-array.md</code><br><code>work/R07-T031/check.py</code></td>
-              <td>Canonical problem specification defines nested list structures that differ from jq array primitives; added explicit TOML exclusion annotations for UUIDs <code>c6cf26de-8ccd-4410-84bd-b9efd88fd2bc</code>, <code>382c5242-587e-4577-b8ce-a5fb51e385a1</code>, and <code>ef1d4790-1b1e-4939-a179-51ace0829dbd</code>, validating 11 included cases with 100% pass rate in an isolated sandbox.</td>
-            </tr>
-            <tr>
-              <td><strong>R07-T032</strong><br><a href="https://github.com/S-AI-Projects/jq/issues/34" target="_blank">Issue #34</a></td>
-              <td><a href="https://github.com/S-AI-Projects/jq/pull/63" target="_blank">PR #63</a><br><span class="pr-badge">🟣 6 tasks done</span></td>
-              <td><code>exercises/practice/atbash-cipher/.docs/instructions.append.md</code><br><code>work/R07-T032/check.py</code></td>
-              <td>Learners frequently encountered edge-case failures due to ambiguous lowercase transformation requirements; placed a prominent caution note specifying case folding before encoding to eliminate regression rates.</td>
-            </tr>
-            <tr>
-              <td><strong>R07-T033</strong><br><a href="https://github.com/S-AI-Projects/jq/issues/35" target="_blank">Issue #35</a></td>
-              <td><a href="https://github.com/S-AI-Projects/jq/pull/69" target="_blank">PR #69</a><br><span class="pr-badge">🟣 6 tasks done</span></td>
-              <td><code>docs/maintenance/reverse-string.md</code><br><code>work/R07-T033/check.py</code></td>
-              <td>Clarified the computational differences between <code>explode | reverse | implode</code> (UTF-8 codepoints) vs array-based reversing, providing debugging guidance and negative-testing assertions against simulated off-by-one errors.</td>
-            </tr>
-            <tr>
-              <td><strong>R07-T034</strong><br><a href="https://github.com/S-AI-Projects/jq/issues/36" target="_blank">Issue #36</a></td>
-              <td><a href="https://github.com/S-AI-Projects/jq/pull/64" target="_blank">PR #64</a><br><span class="pr-badge">🟣 6 tasks done</span></td>
-              <td><code>exercises/practice/two-bucket/.docs/instructions.append.md</code><br><code>work/R07-T034/check.py</code></td>
-              <td>Formulated the mathematical solvability condition using Bézout's identity (gcd of bucket capacities must divide the target volume) so students clearly distinguish algorithmic termination conditions from unsolvable state loops.</td>
-            </tr>
-            <tr>
-              <td><strong>R07-T035</strong><br><a href="https://github.com/S-AI-Projects/jq/issues/37" target="_blank">Issue #37</a></td>
-              <td><a href="https://github.com/S-AI-Projects/jq/pull/65" target="_blank">PR #65</a><br><span class="pr-badge">🟣 6 tasks done</span></td>
-              <td><code>docs/maintenance/robot-simulator.md</code><br><code>work/R07-T035/check.py</code></td>
-              <td>Formally documented the Cartesian coordinate grid system with north-facing positive-y convention and modulo-4 rotational state transitions, resolving learner confusion over turn directions.</td>
-            </tr>
-            <tr>
-              <td><strong>R07-T036</strong><br><a href="https://github.com/S-AI-Projects/jq/issues/38" target="_blank">Issue #38</a></td>
-              <td><a href="https://github.com/S-AI-Projects/jq/pull/66" target="_blank">PR #66</a><br><span class="pr-badge">🟣 6 tasks done</span></td>
-              <td><code>docs/maintenance/gigasecond.md</code><br><code>work/R07-T036/check.py</code></td>
-              <td>Evaluated the architectural trade-offs between <code>fromdateiso8601 / todateiso8601</code> timestamp manipulation vs manual calendar arithmetic, verifying leap-year and UTC boundary handling.</td>
-            </tr>
-            <tr>
-              <td><strong>R07-T037</strong><br><a href="https://github.com/S-AI-Projects/jq/issues/39" target="_blank">Issue #39</a></td>
-              <td><a href="https://github.com/S-AI-Projects/jq/pull/70" target="_blank">PR #70</a><br><span class="pr-badge">🟣 6 tasks done</span></td>
-              <td><code>docs/maintenance/zebra-puzzle.md</code><br><code>work/R07-T037/check.py</code></td>
-              <td>Addressed jq generator stream semantics and Cartesian product evaluation, clarifying <code>rightOf</code> indexing constraints to prevent factorial combinatorial state explosions (5!^5).</td>
-            </tr>
-            <tr>
-              <td><strong>R07-T038</strong><br><a href="https://github.com/S-AI-Projects/jq/issues/40" target="_blank">Issue #40</a></td>
-              <td><a href="https://github.com/S-AI-Projects/jq/pull/67" target="_blank">PR #67</a><br><span class="pr-badge">🟣 6 tasks done</span></td>
-              <td><code>docs/maintenance/luhn.md</code><br><code>work/R07-T038/check.py</code></td>
-              <td>Mapped all maintainer assets across canonical tests, Exercism configuration files, and starter stubs, verifying checksum algorithms and non-digit character sanitization.</td>
-            </tr>
-            <tr>
-              <td><strong>R07-T039</strong><br><a href="https://github.com/S-AI-Projects/jq/issues/41" target="_blank">Issue #41</a></td>
-              <td><a href="https://github.com/S-AI-Projects/jq/pull/71" target="_blank">PR #71</a><br><span class="pr-badge">🟣 6 tasks done</span></td>
-              <td><code>work/R07-T039/check.py</code></td>
-              <td>Exercism's native <code>validate_one_exercise</code> script historically copied <code>.meta/example.jq</code> onto <code>binary-search.jq</code>, which could inadvertently overwrite student starter files; built an isolated temporary workspace runner guaranteeing zero working-tree pollution.</td>
-            </tr>
-            <tr>
-              <td><strong>R07-T040</strong><br><a href="https://github.com/S-AI-Projects/jq/issues/42" target="_blank">Issue #42</a></td>
-              <td><a href="https://github.com/S-AI-Projects/jq/pull/68" target="_blank">PR #68</a><br><span class="pr-badge">🟣 6 tasks done</span></td>
-              <td><code>docs/maintenance/hello-world.md</code><br><code>work/R07-T040/check.py</code></td>
-              <td>Provided a contract walkthrough for track onboarding, documenting jq string output encoding and null-input behavior across the Exercism test runner.</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </section>
-
-    <!-- SECTION 4: PROJECTS -->
-    <section id="projects">
-      <div class="section-header">
-        <h2>4. Software Engineering Projects</h2>
-        <span class="marks">Weight: 2.5 Marks</span>
-      </div>
-
-      <div class="grid-2">
-        <!-- Project 1 -->
-        <div class="card project-card">
-          <div>
-            <h3>QuantPilot — Quantitative Research &amp; Trading Simulator</h3>
-            <div class="project-field">
-              <strong>Problem Statement</strong>
-              <p>Financial engineering students and quantitative researchers lack collaborative, low-latency backtesting and paper-trading environments with deterministic financial arithmetic, rigorous multi-user isolation, and probabilistic risk analysis.</p>
-            </div>
-            <div class="project-field">
-              <strong>Solution Architecture</strong>
-              <p>Engineered a reactive single-page application using React 19 and Vite with TypeScript, integrating Supabase (PostgreSQL with Row Level Security) for multi-tenant isolation across 5 concurrent user workspaces. Built a deterministic financial accounting engine guaranteeing zero rounding discrepancy, integrated Recharts for candlestick and volume charts, and connected Google Gemini API for trade journal risk synthesis.</p>
-            </div>
-            <div class="project-field">
-              <strong>Individual Contribution</strong>
-              <p>Sole architect and developer. Designed the full-stack architecture, developed the deterministic financial math ledger, implemented Supabase database schemas and RLS security policies, built real-time chart rendering, and authored documentation.</p>
-            </div>
-            <div class="tech-stack">
-              <span class="tech-pill">React 19</span>
-              <span class="tech-pill">TypeScript</span>
-              <span class="tech-pill">Vite</span>
-              <span class="tech-pill">Tailwind CSS v4</span>
-              <span class="tech-pill">Supabase (PostgreSQL)</span>
-              <span class="tech-pill">Recharts</span>
-              <span class="tech-pill">Google Gemini API</span>
-            </div>
-          </div>
-          <div>
-            <a class="badge" href="https://github.com/chetanyagulia05-ops/quantpilot" target="_blank" style="font-size: 0.9rem; padding: 0.5rem 1rem;">
-              ➔ View Repository &amp; Documentation
-            </a>
-          </div>
-        </div>
-
-        <!-- Project 2 -->
-        <div class="card project-card">
-          <div>
-            <h3>Interactive LLM Tokenization Engine &amp; Playground</h3>
-            <div class="project-field">
-              <strong>Problem Statement</strong>
-              <p>Machine learning students and developers struggle to intuitively grasp how Large Language Models decompose Unicode text into subword token IDs, byte-pair merges (BPE), and high-dimensional vector embeddings across differing tokenizer architectures.</p>
-            </div>
-            <div class="project-field">
-              <strong>Solution Architecture</strong>
-              <p>Constructed an in-browser client-side tokenization workbench running WebAssembly and Transformers.js. Executes real-time tokenizer parsing directly on the client with zero network latency, color-codes subword token boundaries, computes vocabulary entropy metrics, and simulates cosine similarity across token embeddings in a dynamic vector space.</p>
-            </div>
-            <div class="project-field">
-              <strong>Individual Contribution</strong>
-              <p>Engineered the client-side token parsing pipeline, built the multi-tab visual exploration interface (Tokens, Embeddings, Similarity, and Analogy vector space), optimized rendering loops for real-time keystroke processing, and deployed the interactive playground.</p>
-            </div>
-            <div class="tech-stack">
-              <span class="tech-pill">JavaScript (ES2024)</span>
-              <span class="tech-pill">HTML5 Canvas</span>
-              <span class="tech-pill">Transformers.js</span>
-              <span class="tech-pill">WebAssembly (WASM)</span>
-              <span class="tech-pill">Hugging Face API</span>
-            </div>
-          </div>
-          <div>
-            <a class="badge" href="https://github.com/chetanyagulia05-ops/tokenizer-playground" target="_blank" style="font-size: 0.9rem; padding: 0.5rem 1rem;">
-              ➔ View Repository &amp; Documentation
-            </a>
-          </div>
-        </div>
-
-        <!-- Project 3 -->
-        <div class="card project-card">
-          <div>
-            <h3>envcontract — .env Contract Validator &amp; Secret Leak Scanner</h3>
-            <div class="project-field">
-              <strong>Problem Statement</strong>
-              <p>Engineering teams routinely face runtime misconfigurations from missing or mistyped environment variables, <code>.env.example</code> template drift, and accidental credential leaks committed to version control.</p>
-            </div>
-            <div class="project-field">
-              <strong>Solution Architecture</strong>
-              <p>Built a zero-dependency Python 3.10+ CLI and library using only the standard library. Combines a spec-compliant dotenv parser, a typed schema validator (<code>port</code>, <code>url</code>, <code>email</code>, <code>enum</code>, <code>regex</code>, <code>int</code>, <code>float</code>, <code>bool</code>) with secret redaction, a Shannon-entropy and regex credential scanner, and a deterministic <code>.env.example</code> syncer with CI exit codes and <code>--json</code> reporting.</p>
-            </div>
-            <div class="project-field">
-              <strong>Individual Contribution</strong>
-              <p>Sole author and maintainer. Designed the modular package (<code>parser</code>, <code>validator</code>, <code>scanner</code>, <code>syncer</code>, <code>cli</code>), wrote 15 automated unit and end-to-end CLI tests, configured GitHub Actions CI across Python 3.10–3.13, and published the MIT-licensed repository.</p>
-            </div>
-            <div class="tech-stack">
-              <span class="tech-pill">Python 3.10+</span>
-              <span class="tech-pill">CLI Tooling</span>
-              <span class="tech-pill">Security / Secret Scanning</span>
-              <span class="tech-pill">GitHub Actions CI</span>
-              <span class="tech-pill">Zero Dependencies</span>
-            </div>
-          </div>
-          <div>
-            <a class="badge" href="https://github.com/chetanyagulia05-ops/envcontract" target="_blank" style="font-size: 0.9rem; padding: 0.5rem 1rem;">
-              ➔ View Repository &amp; Documentation
-            </a>
-          </div>
+        <div class="hero-actions">
+          <a href="#skills" class="btn btn-orange">Explore Skills</a>
+          <a href="#projects" class="btn btn-yellow">View Projects</a>
+          <a href="#contact" class="btn btn-black">Get In Touch</a>
         </div>
       </div>
-    </section>
-
-    <!-- SECTION 5: EDUCATION & ACHIEVEMENTS -->
-    <section id="education">
-      <div class="section-header">
-        <h2>5. Education &amp; Verified Achievements</h2>
-        <span class="marks">Weight: 1.0 Mark</span>
+      <div class="hero-photo-wrap">
+        <div class="hero-photo-card">
+          <img
+            src="images/chetanya-profile.jpg"
+            alt="Chetanya Gulia — B.Tech CSE AIML Student"
+            fetchpriority="high"
+            class="hero-photo"
+          />
+          <div class="hero-photo-caption">CHETANYA GULIA &bull; B.TECH CSE AIML (1ST YEAR)</div>
+        </div>
       </div>
+    </div>
+  </section>
 
-      <div class="grid-2">
-        <!-- Academic Background -->
+  <!-- ================= 01. ABOUT ME ================= -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="eyebrow">
+        <span>01. BACKGROUND &amp; OBJECTIVES</span>
+      </div>
+      <h2 class="section-title">ABOUT ME</h2>
+      <p class="section-sub">
+        Formal background, academic program, technical focus areas, and professional objectives.
+      </p>
+
+      <div class="about-grid">
         <div class="card">
-          <h3 style="font-family: var(--font-heading); margin-bottom: 1.25rem;">Academic Background</h3>
-          <div class="timeline-item">
-            <div class="timeline-date">2024 — 2028 (Expected Graduation: June 2028)</div>
-            <h4>Bachelor of Technology (B.Tech) in Computer Science &amp; Artificial Intelligence</h4>
-            <p style="color: var(--text-muted); font-size: 0.95rem;">Newton School of Technology (in partnership with Ajeenkya DY Patil University, Pune)</p>
-            <p style="margin-top: 0.5rem; font-size: 0.9rem;">
-              <strong>Key Coursework:</strong> Data Structures &amp; Algorithms, Systems Programming, Open-Source Software Engineering (S&amp;AI), Linear Algebra &amp; Probability, Object-Oriented System Architecture.
+          <h3>Professional Profile</h3>
+          <p class="about-statement">
+            I am currently a first-year undergraduate student pursuing my <strong>B.Tech CSE AIML</strong> (Computer Science &amp; Engineering with specialization in Artificial Intelligence &amp; Machine Learning) at <strong>Newton School of Technology</strong> (expected graduation: 2030).
+          </p>
+          <p class="about-statement">
+            My core areas of technical focus encompass <strong>algorithmic problem solving, systems software architecture, web application development</strong>, and <strong>interactive developer tools for artificial intelligence</strong>.
+          </p>
+          <p class="about-statement">
+            Through dedicated project development and rigorous coursework, I engineer clean, performant applications utilizing Python, TypeScript, modern web APIs, and quantitative computational principles.
+          </p>
+          <div class="objective-box">
+            <div class="objective-title">Career Objective &amp; Target Roles</div>
+            <p class="objective-text">
+              Actively preparing for <strong>Software Engineering (SWE)</strong> and <strong>AI/ML Internships</strong> where I can apply strong data structures and algorithms, robust architectural design, and modern full-stack development skills to high-impact products.
             </p>
           </div>
         </div>
 
-        <!-- Verified Accomplishments -->
         <div class="card">
-          <h3 style="font-family: var(--font-heading); margin-bottom: 1.25rem;">Verified Accomplishments</h3>
-          <ul class="skill-list">
-            <li class="timeline-item" style="padding-left: 1.5rem; margin-bottom: 1.25rem;">
-              <div class="timeline-date">November 2026</div>
-              <strong>S&amp;AI Open-Source Excellence (S-AI-Projects/jq)</strong><br>
-              Authored 10 verified production-grade pull requests with automated test harnesses and maintainer docs.<br>
-              <a class="skill-link" href="https://github.com/S-AI-Projects/jq/pulls?q=is%3Apr+author%3Achetanyagulia05-ops" target="_blank">↳ Verification: Official GitHub PR Records</a>
+          <h3>Academic Summary</h3>
+          <ul class="fact-list">
+            <li class="fact-item">
+              <strong>Degree:</strong>B.Tech CSE AIML
             </li>
-            <li class="timeline-item" style="padding-left: 1.5rem; margin-bottom: 1.25rem;">
-              <div class="timeline-date">August 2024</div>
-              <strong>HackerRank Certified — Problem Solving &amp; Python</strong><br>
-              Verified technical assessment in algorithms, time complexity analysis, and Python internals.<br>
-              <a class="skill-link" href="https://www.hackerrank.com/certificates/6ba572d4ecf8" target="_blank">↳ Verification: Certificate ID #6ba572d4ecf8</a>
+            <li class="fact-item">
+              <strong>Institution:</strong>Newton School of Technology
             </li>
-            <li class="timeline-item" style="padding-left: 1.5rem; margin-bottom: 1.25rem;">
-              <div class="timeline-date">Active 2024 — 2026</div>
-              <strong>LeetCode Algorithmic Problem Solving Profile</strong><br>
-              Regular practice across graph algorithms, dynamic programming, and data structures.<br>
-              <a class="skill-link" href="https://leetcode.com/u/chetanyagulia05/" target="_blank">↳ Verification: LeetCode Profile (@chetanyagulia05)</a>
+            <li class="fact-item">
+              <strong>Academic Year:</strong>1st Year (First-Year Undergraduate)
             </li>
-            <li class="timeline-item" style="padding-left: 1.5rem; margin-bottom: 0;">
-              <div class="timeline-date">October 2024</div>
-              <strong>Newton School Collegiate AI Hackathon — Finalist</strong><br>
-              Designed and presented QuantPilot, a collaborative paper-trading and quantitative research workbench.<br>
-              <a class="skill-link" href="https://github.com/chetanyagulia05-ops/quantpilot" target="_blank">↳ Verification: QuantPilot System Release</a>
+            <li class="fact-item">
+              <strong>Timeline:</strong>2026 &ndash; 2030
+            </li>
+            <li class="fact-item">
+              <strong>Core Focus:</strong>Algorithms, AI Systems, Full-Stack Dev
+            </li>
+            <li class="fact-item">
+              <strong>GitHub:</strong>
+              <a href="https://github.com/chetanyagulia05-ops" target="_blank" rel="noopener noreferrer" style="color:var(--blue);font-weight:700;">@chetanyagulia05-ops</a>
+            </li>
+            <li class="fact-item">
+              <strong>Status:</strong>Open for Future Technical Internships
             </li>
           </ul>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- SECTION 6: CONTACT -->
-    <section id="contact">
-      <div class="section-header">
-        <h2>6. Contact Mechanisms</h2>
-        <span class="marks">Weight: 1.0 Mark</span>
+  <!-- ================= 02. SKILLS ================= -->
+  <section id="skills" class="section">
+    <div class="container">
+      <div class="eyebrow">
+        <span>02. APPLIED TECHNICAL COMPETENCIES</span>
       </div>
+      <h2 class="section-title">CATEGORIZED SKILLS</h2>
+      <p class="section-sub">
+        Every technical skill is substantiated by a direct hyperlink to verified project repositories or accredited credentials demonstrating applied hands-on experience.
+      </p>
+
+      <!-- Category 1: Languages -->
+      <div class="skills-category-group">
+        <div class="skills-category-title">
+          <span>Programming &amp; Core Languages</span>
+          <span style="font-size:0.78rem;font-weight:700;color:var(--muted);text-transform:none;">Linked to Applied Code</span>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-box">
+            <div class="skill-box-top">
+              <span class="skill-badge lang">Language</span>
+              <h4 class="skill-name">Python</h4>
+              <p class="skill-desc">
+                Algorithmic problem solving, numerical modeling, backend data computation, and problem set implementations.
+              </p>
+            </div>
+            <a
+              href="https://cs50.harvard.edu/certificates/4975616d-22f1-44ef-b454-d5aea4341974"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="skill-proof-link"
+            >
+              Verified via Harvard CS50 Python Credential ↗
+            </a>
+          </div>
+
+          <div class="skill-box">
+            <div class="skill-box-top">
+              <span class="skill-badge lang">Language</span>
+              <h4 class="skill-name">TypeScript / JavaScript</h4>
+              <p class="skill-desc">
+                Type-safe application architecture, interactive browser runtimes, client-side token analysis, and state synchronization.
+              </p>
+            </div>
+            <a
+              href="https://github.com/chetanyagulia05-ops/quantpilot"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="skill-proof-link"
+            >
+              Applied in QuantPilot Platform ↗
+            </a>
+          </div>
+
+          <div class="skill-box">
+            <div class="skill-box-top">
+              <span class="skill-badge lang">Markup &amp; Styling</span>
+              <h4 class="skill-name">HTML5 &amp; Modern CSS</h4>
+              <p class="skill-desc">
+                Semantic document architecture, accessible native dialogs, responsive CSS Grid, Flexbox, and zero-dependency design systems.
+              </p>
+            </div>
+            <a
+              href="https://github.com/chetanyagulia05-ops/chetanyagulia05-ops.github.io"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="skill-proof-link"
+            >
+              Applied in Portfolio Source &amp; IBM Web Dev ↗
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Category 2: AI & Applied Frameworks -->
+      <div class="skills-category-group">
+        <div class="skills-category-title">
+          <span>AI, Machine Learning &amp; Web Systems</span>
+          <span style="font-size:0.78rem;font-weight:700;color:var(--muted);text-transform:none;">Linked to Applied Code</span>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-box">
+            <div class="skill-box-top">
+              <span class="skill-badge fw">AI &amp; LLM</span>
+              <h4 class="skill-name">Generative AI &amp; LLM Tooling</h4>
+              <p class="skill-desc">
+                Byte-pair encoding (BPE) tokenization, visual token boundary inspectors, embedding vector representations, and chatbot architectures.
+              </p>
+            </div>
+            <a
+              href="https://github.com/chetanyagulia05-ops/tokenizer-playground"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="skill-proof-link"
+            >
+              Applied in Tokenizer Playground &amp; BCG X ↗
+            </a>
+          </div>
+
+          <div class="skill-box">
+            <div class="skill-box-top">
+              <span class="skill-badge fw">Machine Learning</span>
+              <h4 class="skill-name">AI Literacy &amp; Safety Guardrails</h4>
+              <p class="skill-desc">
+                Foundational machine learning models, ethical deployment frameworks, hallucination mitigations, and capability evaluation.
+              </p>
+            </div>
+            <a
+              href="images/cert-claude-academy.png"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="skill-proof-link"
+            >
+              Verified via Claude Academy &amp; IBM Credentials ↗
+            </a>
+          </div>
+
+          <div class="skill-box">
+            <div class="skill-box-top">
+              <span class="skill-badge fw">Quantitative</span>
+              <h4 class="skill-name">Quantitative Market Analytics</h4>
+              <p class="skill-desc">
+                Quantitative risk modeling, Sharpe ratio calculations, maximum portfolio drawdown metrics, and paper trading execution simulations.
+              </p>
+            </div>
+            <a
+              href="https://github.com/chetanyagulia05-ops/quantpilot"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="skill-proof-link"
+            >
+              Applied in QuantPilot Backtesting Engine ↗
+            </a>
+          </div>
+
+          <div class="skill-box">
+            <div class="skill-box-top">
+              <span class="skill-badge fw">ONNX &amp; Wasm</span>
+              <h4 class="skill-name">Transformers.js &amp; Wasm Inference</h4>
+              <p class="skill-desc">
+                In-browser 8-bit quantized ONNX inference, log-softmax sequence probability evaluation, entropy calculation, and token surprise visualization.
+              </p>
+            </div>
+            <a
+              href="https://github.com/chetanyagulia05-ops/perplexity-explorer"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="skill-proof-link"
+            >
+              Applied in Perplexity Explorer ↗
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Category 3: Tools & Methodologies -->
+      <div class="skills-category-group">
+        <div class="skills-category-title">
+          <span>Developer Tools &amp; Methodologies</span>
+          <span style="font-size:0.78rem;font-weight:700;color:var(--muted);text-transform:none;">Linked to Applied Code</span>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-box">
+            <div class="skill-box-top">
+              <span class="skill-badge tool">Version Control</span>
+              <h4 class="skill-name">Git &amp; GitHub Architecture</h4>
+              <p class="skill-desc">
+                Branch management, commit hygiene, multi-repository tracking, release staging, and open-source project documentation.
+              </p>
+            </div>
+            <a
+              href="https://github.com/chetanyagulia05-ops"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="skill-proof-link"
+            >
+              Active on GitHub Profile @chetanyagulia05-ops ↗
+            </a>
+          </div>
+
+          <div class="skill-box">
+            <div class="skill-box-top">
+              <span class="skill-badge tool">Algorithms</span>
+              <h4 class="skill-name">Competitive Problem Solving</h4>
+              <p class="skill-desc">
+                Asymptotic complexity optimization, graph algorithms, dynamic programming, mathematical proofs, and contest strategy.
+              </p>
+            </div>
+            <a
+              href="https://codeforces.com/profile/KiraLonely"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="skill-proof-link"
+            >
+              Practiced on Codeforces @KiraLonely ↗
+            </a>
+          </div>
+
+          <div class="skill-box">
+            <div class="skill-box-top">
+              <span class="skill-badge tool">Methodology</span>
+              <h4 class="skill-name">Modern Web Deployment &amp; CI/CD</h4>
+              <p class="skill-desc">
+                Static and edge hosting pipelines, headless deployment management, responsive asset optimization, and accessibility testing.
+              </p>
+            </div>
+            <a
+              href="https://chetanyagulia.netlify.app"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="skill-proof-link"
+            >
+              Live on Netlify Edge Pipeline ↗
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+    <!-- ================= 03. S&AI OPEN-SOURCE CONTRIBUTIONS ================= -->
+  <section id="contributions" class="section">
+    <div class="container">
+      <div class="eyebrow">
+        <span>03. COURSE OPEN-SOURCE CONTRIBUTIONS</span>
+      </div>
+      <h2 class="section-title">S&amp;AI OPEN-SOURCE CONTRIBUTIONS</h2>
+      <p class="section-sub">
+        Official coursework contribution module for Software &amp; AI (S&amp;AI). All 10 assigned pull requests submitted against the official course repository, strictly verified on GitHub with completed task checklists.
+      </p>
+
+      <!-- Repo Banner -->
+      <div class="sai-intro-box">
+        <div class="sai-intro-text">
+          <h3>Coursework Repository: S-AI-Projects/jq</h3>
+          <p>
+            Upstream Repo: <a href="https://github.com/S-AI-Projects/jq" target="_blank" rel="noopener noreferrer" style="color:var(--blue);font-weight:700;">github.com/S-AI-Projects/jq</a> &bull;
+            Working Fork: <a href="https://github.com/chetanyagulia05-ops/jq" target="_blank" rel="noopener noreferrer" style="color:var(--blue);font-weight:700;">github.com/chetanyagulia05-ops/jq</a> &bull;
+            Official Student Handle: <strong>@chetanyagulia05-ops</strong>
+          </p>
+        </div>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;">
+          <a
+            href="https://github.com/S-AI-Projects/jq/pulls?q=is%3Apr+author%3Achetanyagulia05-ops"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="sai-repo-link"
+            style="background:var(--yellow);"
+          >
+            View All 10 Course PRs ↗
+          </a>
+          <a
+            href="https://github.com/chetanyagulia05-ops"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="sai-repo-link"
+          >
+            GitHub Profile ↗
+          </a>
+        </div>
+      </div>
+
+      <!-- S&AI Submission Registry Card (Overview) -->
+      <div class="sai-status-card">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:12px;">
+          <h4 style="margin-bottom:0;">S&amp;AI Coursework Contribution Hub — 10 Verified Tasks</h4>
+          <span class="rubric-tag" style="background:#dcfce7;color:#166534;border:2px solid var(--ink);padding:6px 14px;font-weight:900;font-size:0.9rem;">
+            🟣 10 / 10 PRs VERIFIED (6 TASKS DONE EACH)
+          </span>
+        </div>
+        <p>
+          Every pull request strictly fulfills the course rubric requirements: unique task branch, exact PR template from Section 4 of the guidelines, issue linking format (<code style="background:#f3f4f6;padding:2px 6px;border:1px solid #ccc;font-weight:700;">Fixes: #N</code>), local check harness, and full task list badge (<code style="background:#f3f4f6;padding:2px 6px;border:1px solid #ccc;font-weight:700;">6 tasks done</code>). Below is the comprehensive record of all 10 completed tasks:
+        </p>
+
+        <!-- Summary Table -->
+        <div style="overflow-x:auto;margin-top:18px;border:var(--border-thin);">
+          <table style="width:100%;border-collapse:collapse;font-size:0.9rem;text-align:left;">
+            <thead>
+              <tr style="background:#f3f4f6;border-bottom:var(--border-thin);">
+                <th style="padding:10px 14px;font-weight:900;font-size:0.8rem;text-transform:uppercase;">Task ID</th>
+                <th style="padding:10px 14px;font-weight:900;font-size:0.8rem;text-transform:uppercase;">Target Exercise</th>
+                <th style="padding:10px 14px;font-weight:900;font-size:0.8rem;text-transform:uppercase;">Issue</th>
+                <th style="padding:10px 14px;font-weight:900;font-size:0.8rem;text-transform:uppercase;">Pull Request</th>
+                <th style="padding:10px 14px;font-weight:900;font-size:0.8rem;text-transform:uppercase;">Status</th>
+                <th style="padding:10px 14px;font-weight:900;font-size:0.8rem;text-transform:uppercase;">Core Resolution Summary</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr style="border-bottom:1px solid #e5e7eb;">
+                <td style="padding:10px 14px;font-weight:800;font-family:var(--mono);">R07-T031</td>
+                <td style="padding:10px 14px;font-weight:700;">flatten-array</td>
+                <td style="padding:10px 14px;"><a href="https://github.com/S-AI-Projects/jq/issues/4" target="_blank" rel="noopener noreferrer" style="color:var(--blue);font-weight:700;">#4</a></td>
+                <td style="padding:10px 14px;"><a href="https://github.com/S-AI-Projects/jq/pull/62" target="_blank" rel="noopener noreferrer" style="color:var(--blue);font-weight:700;">PR #62 ↗</a></td>
+                <td style="padding:10px 14px;"><span style="color:#7c3aed;font-weight:800;font-family:var(--mono);font-size:0.8rem;">🟣 6 tasks done</span></td>
+                <td style="padding:10px 14px;color:var(--muted);">tests.toml canonical case exclusion annotations &amp; mapping</td>
+              </tr>
+              <tr style="border-bottom:1px solid #e5e7eb;background:#fafafa;">
+                <td style="padding:10px 14px;font-weight:800;font-family:var(--mono);">R07-T032</td>
+                <td style="padding:10px 14px;font-weight:700;">atbash-cipher</td>
+                <td style="padding:10px 14px;"><a href="https://github.com/S-AI-Projects/jq/issues/34" target="_blank" rel="noopener noreferrer" style="color:var(--blue);font-weight:700;">#34</a></td>
+                <td style="padding:10px 14px;"><a href="https://github.com/S-AI-Projects/jq/pull/63" target="_blank" rel="noopener noreferrer" style="color:var(--blue);font-weight:700;">PR #63 ↗</a></td>
+                <td style="padding:10px 14px;"><span style="color:#7c3aed;font-weight:800;font-family:var(--mono);font-size:0.8rem;">🟣 6 tasks done</span></td>
+                <td style="padding:10px 14px;color:var(--muted);">Reproducible generator workflow &amp; lowercase normalization check</td>
+              </tr>
+              <tr style="border-bottom:1px solid #e5e7eb;">
+                <td style="padding:10px 14px;font-weight:800;font-family:var(--mono);">R07-T033</td>
+                <td style="padding:10px 14px;font-weight:700;">reverse-string</td>
+                <td style="padding:10px 14px;"><a href="https://github.com/S-AI-Projects/jq/issues/35" target="_blank" rel="noopener noreferrer" style="color:var(--blue);font-weight:700;">#35</a></td>
+                <td style="padding:10px 14px;"><a href="https://github.com/S-AI-Projects/jq/pull/69" target="_blank" rel="noopener noreferrer" style="color:var(--blue);font-weight:700;">PR #69 ↗</a></td>
+                <td style="padding:10px 14px;"><span style="color:#7c3aed;font-weight:800;font-family:var(--mono);font-size:0.8rem;">🟣 6 tasks done</span></td>
+                <td style="padding:10px 14px;color:var(--muted);">UTF-8 Unicode codepoint hints &amp; mutant regression test suite</td>
+              </tr>
+              <tr style="border-bottom:1px solid #e5e7eb;background:#fafafa;">
+                <td style="padding:10px 14px;font-weight:800;font-family:var(--mono);">R07-T034</td>
+                <td style="padding:10px 14px;font-weight:700;">two-bucket</td>
+                <td style="padding:10px 14px;"><a href="https://github.com/S-AI-Projects/jq/issues/36" target="_blank" rel="noopener noreferrer" style="color:var(--blue);font-weight:700;">#36</a></td>
+                <td style="padding:10px 14px;"><a href="https://github.com/S-AI-Projects/jq/pull/64" target="_blank" rel="noopener noreferrer" style="color:var(--blue);font-weight:700;">PR #64 ↗</a></td>
+                <td style="padding:10px 14px;"><span style="color:#7c3aed;font-weight:800;font-family:var(--mono);font-size:0.8rem;">🟣 6 tasks done</span></td>
+                <td style="padding:10px 14px;color:var(--muted);">B&eacute;zout's identity impossible-goal guard &amp; state refactoring</td>
+              </tr>
+              <tr style="border-bottom:1px solid #e5e7eb;">
+                <td style="padding:10px 14px;font-weight:800;font-family:var(--mono);">R07-T035</td>
+                <td style="padding:10px 14px;font-weight:700;">robot-simulator</td>
+                <td style="padding:10px 14px;"><a href="https://github.com/S-AI-Projects/jq/issues/37" target="_blank" rel="noopener noreferrer" style="color:var(--blue);font-weight:700;">#37</a></td>
+                <td style="padding:10px 14px;"><a href="https://github.com/S-AI-Projects/jq/pull/65" target="_blank" rel="noopener noreferrer" style="color:var(--blue);font-weight:700;">PR #65 ↗</a></td>
+                <td style="padding:10px 14px;"><span style="color:#7c3aed;font-weight:800;font-family:var(--mono);font-size:0.8rem;">🟣 6 tasks done</span></td>
+                <td style="padding:10px 14px;color:var(--muted);">Cartesian +y grid convention &amp; modulo-4 rotational turn complexity</td>
+              </tr>
+              <tr style="border-bottom:1px solid #e5e7eb;background:#fafafa;">
+                <td style="padding:10px 14px;font-weight:800;font-family:var(--mono);">R07-T036</td>
+                <td style="padding:10px 14px;font-weight:700;">gigasecond</td>
+                <td style="padding:10px 14px;"><a href="https://github.com/S-AI-Projects/jq/issues/38" target="_blank" rel="noopener noreferrer" style="color:var(--blue);font-weight:700;">#38</a></td>
+                <td style="padding:10px 14px;"><a href="https://github.com/S-AI-Projects/jq/pull/66" target="_blank" rel="noopener noreferrer" style="color:var(--blue);font-weight:700;">PR #66 ↗</a></td>
+                <td style="padding:10px 14px;"><span style="color:#7c3aed;font-weight:800;font-family:var(--mono);font-size:0.8rem;">🟣 6 tasks done</span></td>
+                <td style="padding:10px 14px;color:var(--muted);">ISO-8601 vs POSIX timestamp filters &amp; UTC offset normalization</td>
+              </tr>
+              <tr style="border-bottom:1px solid #e5e7eb;">
+                <td style="padding:10px 14px;font-weight:800;font-family:var(--mono);">R07-T037</td>
+                <td style="padding:10px 14px;font-weight:700;">zebra-puzzle</td>
+                <td style="padding:10px 14px;"><a href="https://github.com/S-AI-Projects/jq/issues/39" target="_blank" rel="noopener noreferrer" style="color:var(--blue);font-weight:700;">#39</a></td>
+                <td style="padding:10px 14px;"><a href="https://github.com/S-AI-Projects/jq/pull/70" target="_blank" rel="noopener noreferrer" style="color:var(--blue);font-weight:700;">PR #70 ↗</a></td>
+                <td style="padding:10px 14px;"><span style="color:#7c3aed;font-weight:800;font-family:var(--mono);font-size:0.8rem;">🟣 6 tasks done</span></td>
+                <td style="padding:10px 14px;color:var(--muted);">Backtracking stream reduction (24B to &lt;50 operations) &amp; rightOf constraint</td>
+              </tr>
+              <tr style="border-bottom:1px solid #e5e7eb;background:#fafafa;">
+                <td style="padding:10px 14px;font-weight:800;font-family:var(--mono);">R07-T038</td>
+                <td style="padding:10px 14px;font-weight:700;">luhn</td>
+                <td style="padding:10px 14px;"><a href="https://github.com/S-AI-Projects/jq/issues/40" target="_blank" rel="noopener noreferrer" style="color:var(--blue);font-weight:700;">#40</a></td>
+                <td style="padding:10px 14px;"><a href="https://github.com/S-AI-Projects/jq/pull/67" target="_blank" rel="noopener noreferrer" style="color:var(--blue);font-weight:700;">PR #67 ↗</a></td>
+                <td style="padding:10px 14px;"><span style="color:#7c3aed;font-weight:800;font-family:var(--mono);font-size:0.8rem;">🟣 6 tasks done</span></td>
+                <td style="padding:10px 14px;color:var(--muted);">Maintainer file asset mapping &amp; automated schema integrity validator</td>
+              </tr>
+              <tr style="border-bottom:1px solid #e5e7eb;">
+                <td style="padding:10px 14px;font-weight:800;font-family:var(--mono);">R07-T039</td>
+                <td style="padding:10px 14px;font-weight:700;">binary-search</td>
+                <td style="padding:10px 14px;"><a href="https://github.com/S-AI-Projects/jq/issues/41" target="_blank" rel="noopener noreferrer" style="color:var(--blue);font-weight:700;">#41</a></td>
+                <td style="padding:10px 14px;"><a href="https://github.com/S-AI-Projects/jq/pull/71" target="_blank" rel="noopener noreferrer" style="color:var(--blue);font-weight:700;">PR #71 ↗</a></td>
+                <td style="padding:10px 14px;"><span style="color:#7c3aed;font-weight:800;font-family:var(--mono);font-size:0.8rem;">🟣 6 tasks done</span></td>
+                <td style="padding:10px 14px;color:var(--muted);">Isolated tempfile sandbox runner protecting student starter stubs</td>
+              </tr>
+              <tr style="background:#fafafa;">
+                <td style="padding:10px 14px;font-weight:800;font-family:var(--mono);">R07-T040</td>
+                <td style="padding:10px 14px;font-weight:700;">hello-world</td>
+                <td style="padding:10px 14px;"><a href="https://github.com/S-AI-Projects/jq/issues/42" target="_blank" rel="noopener noreferrer" style="color:var(--blue);font-weight:700;">#42</a></td>
+                <td style="padding:10px 14px;"><a href="https://github.com/S-AI-Projects/jq/pull/68" target="_blank" rel="noopener noreferrer" style="color:var(--blue);font-weight:700;">PR #68 ↗</a></td>
+                <td style="padding:10px 14px;"><span style="color:#7c3aed;font-weight:800;font-family:var(--mono);font-size:0.8rem;">🟣 6 tasks done</span></td>
+                <td style="padding:10px 14px;color:var(--muted);">Introductory jq filter contract walkthrough &amp; stdin decision table</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 04. PROJECTS ================= -->
+  <section id="projects" class="section">
+    <div class="container">
+      <div class="eyebrow">
+        <span>04. TECHNICAL SOFTWARE PROJECTS</span>
+      </div>
+      <h2 class="section-title">FEATURED PROJECTS</h2>
+      <p class="section-sub">
+        In-depth architectural breakdowns of original technical projects, detailing problem statements, system architectures, full technology stacks, individual contributions, and documentation links.
+      </p>
+
+      <div class="projects-container">
+
+        <!-- PROJECT 1: TOKENIZER PLAYGROUND -->
+        <article class="project-card">
+          <div class="project-card-header">
+            <div class="project-title-group">
+              <h3>Tokenizer Playground &amp; LLM Pipeline Inspector</h3>
+              <p class="project-tagline">Interactive Browser Workbench for Real-Time LLM Tokenization, BPE &amp; Vector Embeddings</p>
+            </div>
+            <div class="project-links-row">
+              <a
+                href="https://tokenizer-3d-pipeline.netlify.app"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-btn btn-live"
+              >
+                Launch Live App ↗
+              </a>
+              <a
+                href="https://github.com/chetanyagulia05-ops/tokenizer-playground"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-btn btn-github"
+              >
+                GitHub Repository ↗
+              </a>
+            </div>
+          </div>
+
+          <div class="project-details-grid">
+            <div class="project-detail-box">
+              <div class="project-detail-label">Problem Statement</div>
+              <p class="project-detail-text">
+                Understanding how modern Large Language Models (LLMs) discretize natural text into subwords, byte-pair encodings (BPE), and high-dimensional vector representations is typically obscured by closed Python APIs or black-box server endpoints. Learners and researchers lack an instantaneous, responsive visual playground to inspect token boundary edge cases, multi-byte Unicode handling, whitespace variations, and embedding coordinate distributions directly in the browser without server latency or data collection.
+              </p>
+            </div>
+
+            <div class="project-detail-box">
+              <div class="project-detail-label">Solution Architecture</div>
+              <p class="project-detail-text">
+                Architected a completely client-side tokenization and inspection engine. The system implements a modular lexical analyzer that breaks input streams into subword tokens in real time, generates contrasting visual token tags, calculates per-token metrics (token ID, byte length, character offsets), and simulates token vector projections using Canvas API rendering. Because all execution runs locally in the browser runtime, it offers zero latency, complete data privacy, and instantaneous re-renders on every keystroke.
+              </p>
+            </div>
+          </div>
+
+          <div class="project-tech-bar">
+            <div>
+              <span style="font-size:0.75rem;font-weight:900;text-transform:uppercase;color:var(--muted);margin-right:8px;">Tech Stack:</span>
+              <span class="tech-badges-list">
+                <span class="tech-pill">JavaScript (ES2022+)</span>
+                <span class="tech-pill">HTML5 Canvas API</span>
+                <span class="tech-pill">CSS Grid &amp; Modern Flexbox</span>
+                <span class="tech-pill">Unicode / BPE Tokenizer</span>
+                <span class="tech-pill">Netlify Edge Deploy</span>
+              </span>
+            </div>
+            <div class="individual-role-tag">
+              Role: Sole Architect &amp; Developer (100% Individual Contribution)
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 2: QUANTPILOT -->
+        <article class="project-card">
+          <div class="project-card-header">
+            <div class="project-title-group">
+              <h3>QuantPilot — Quantitative Research &amp; Paper-Trading Platform</h3>
+              <p class="project-tagline">Multi-User Market Simulation, Algorithmic Backtesting &amp; Portfolio Risk Analytics</p>
+            </div>
+            <div class="project-links-row">
+              <a
+                href="https://quantpilot-terminal.netlify.app"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-btn btn-live"
+              >
+                Launch Live App ↗
+              </a>
+              <a
+                href="https://github.com/chetanyagulia05-ops/quantpilot"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-btn btn-github"
+              >
+                GitHub Repository &amp; Docs ↗
+              </a>
+            </div>
+          </div>
+
+          <div class="project-details-grid">
+            <div class="project-detail-box">
+              <div class="project-detail-label">Problem Statement</div>
+              <p class="project-detail-text">
+                Developing and validating algorithmic trading strategies requires clean historical data, accurate simulation of transaction costs, and portfolio risk evaluation. Students and independent quantitative researchers frequently face fragmented toolchains—using disconnected spreadsheets for calculations and manual journals for backtests—lacking an integrated collaborative platform to simulate paper trading with authentic risk metrics.
+              </p>
+            </div>
+
+            <div class="project-detail-box">
+              <div class="project-detail-label">Solution Architecture</div>
+              <p class="project-detail-text">
+                Engineered a modular quantitative research platform built on TypeScript and Python. Features include a deterministic order matching and execution simulator, historical time-series backtesting pipelines, and quantitative risk indicator modules computing rolling Sharpe ratios, maximum portfolio drawdowns, and annualized volatilities. The frontend delivers real-time portfolio allocation visualizations while the backend coordinates multi-user strategy evaluation with clean API boundaries.
+              </p>
+            </div>
+          </div>
+
+          <div class="project-tech-bar">
+            <div>
+              <span style="font-size:0.75rem;font-weight:900;text-transform:uppercase;color:var(--muted);margin-right:8px;">Tech Stack:</span>
+              <span class="tech-badges-list">
+                <span class="tech-pill">TypeScript</span>
+                <span class="tech-pill">Node.js</span>
+                <span class="tech-pill">Python (NumPy, Pandas)</span>
+                <span class="tech-pill">RESTful API Design</span>
+                <span class="tech-pill">Financial Risk Modeling</span>
+              </span>
+            </div>
+            <div class="individual-role-tag">
+              Role: Lead Systems Architect &amp; Backend Engineer (Core Architecture &amp; Backtesting Engine)
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 3: PERPLEXITY EXPLORER -->
+        <article class="project-card">
+          <div class="project-card-header">
+            <div class="project-title-group">
+              <h3>Perplexity Explorer — In-Browser LLM Entropy &amp; Probability Lab</h3>
+              <p class="project-tagline">Zero-Backend Causal Language Model Token Probability, Surprise Heatmap &amp; Next-Token Generator</p>
+            </div>
+            <div class="project-links-row">
+              <a
+                href="https://perplexity-explorer-ai.netlify.app"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-btn btn-live"
+              >
+                Launch Live App ↗
+              </a>
+              <a
+                href="https://github.com/chetanyagulia05-ops/perplexity-explorer"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-btn btn-github"
+              >
+                GitHub Repository ↗
+              </a>
+            </div>
+          </div>
+
+          <div class="project-details-grid">
+            <div class="project-detail-box">
+              <div class="project-detail-label">Problem Statement</div>
+              <p class="project-detail-text">
+                Language model evaluation metrics such as cross-entropy loss, Shannon self-information (bits of surprise), and sequence perplexity are often treated as opaque numbers returned by GPU training scripts. Students and ML engineers rarely get to interactively inspect how a real autoregressive transformer assigns conditional probabilities token-by-token, or why a single unexpected word dramatically spikes overall sentence perplexity.
+              </p>
+            </div>
+
+            <div class="project-detail-box">
+              <div class="project-detail-label">Solution Architecture</div>
+              <p class="project-detail-text">
+                Built a 100% client-side AI interpretability workbench powered by 8-bit quantized DistilGPT-2 ONNX weights running via Transformers.js and WebAssembly. Engineered numerically stable log-softmax pipelines to compute exact token probabilities, an executive KPI strip, an interactive token surprise heatmap, an inline SVG information-entropy curve, side-by-side sentence perplexity comparison, interactive next-token autocomplete, and automatic Python reproduction script generation—wrapped in a dual Emerald &amp; Mint glassmorphism theme system.
+              </p>
+            </div>
+          </div>
+
+          <div class="project-tech-bar">
+            <div>
+              <span style="font-size:0.75rem;font-weight:900;text-transform:uppercase;color:var(--muted);margin-right:8px;">Tech Stack:</span>
+              <span class="tech-badges-list">
+                <span class="tech-pill">Transformers.js (DistilGPT-2 ONNX)</span>
+                <span class="tech-pill">WebAssembly</span>
+                <span class="tech-pill">JavaScript (ES2022+)</span>
+                <span class="tech-pill">Inline SVG Data Viz</span>
+                <span class="tech-pill">CSS3 Glassmorphism</span>
+                <span class="tech-pill">Netlify Edge Deploy</span>
+              </span>
+            </div>
+            <div class="individual-role-tag">
+              Role: Sole Architect &amp; Developer (100% Individual Contribution)
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 05. EDUCATION & ACHIEVEMENTS ================= -->
+  <section id="education-achievements" class="section">
+    <div class="container">
+      <div class="eyebrow">
+        <span>05. ACADEMIC CREDENTIALS &amp; MILESTONES</span>
+      </div>
+      <h2 class="section-title">EDUCATION &amp; ACHIEVEMENTS</h2>
+      <p class="section-sub">
+        Formal degree credentials, institution, expected graduation date, and externally verifiable industry certifications complete with dates, credentials IDs, and direct verification links.
+      </p>
+
+      <!-- Academic Background -->
+      <div class="edu-block">
+        <div class="edu-header">
+          <div class="edu-title-group">
+            <h3>B.Tech CSE AIML</h3>
+            <p class="edu-institution">Newton School of Technology &bull; Delhi NCR / Pune</p>
+          </div>
+          <span class="edu-timeline-badge">2026 &ndash; 2030 (Expected)</span>
+        </div>
+        <div class="edu-grid">
+          <div class="edu-info-item">
+            <div class="edu-info-label">Academic Standing</div>
+            <div class="edu-info-val">1st Year (First-Year Undergraduate)</div>
+          </div>
+          <div class="edu-info-item">
+            <div class="edu-info-label">Degree Program</div>
+            <div class="edu-info-val">B.Tech CSE AIML</div>
+          </div>
+          <div class="edu-info-item">
+            <div class="edu-info-label">Focus Areas</div>
+            <div class="edu-info-val">Algorithms, AI Systems, Full-Stack Dev</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Verified Achievements Grid -->
+      <h3 class="achievements-heading">Verified Accomplishments &amp; Certifications</h3>
+      <div class="achievements-grid">
+
+        <!-- 1. CS50 PYTHON -->
+        <div class="achievement-card">
+          <div>
+            <div class="ach-top">
+              <span class="ach-year">2026</span>
+              <span class="ach-badge badge-orange">HARVARD CS50</span>
+            </div>
+            <div
+              class="cert-thumb-wrap"
+              tabindex="0"
+              role="button"
+              aria-label="View CS50 Python Certificate"
+              onclick="openCert('images/cert-cs50-python.jpg', 'CS50: Introduction to Programming with Python — Harvard University')"
+              onkeydown="if(event.key==='Enter'||event.key===' ')openCert('images/cert-cs50-python.jpg', 'CS50: Introduction to Programming with Python — Harvard University')"
+            >
+              <img
+                src="images/cert-cs50-python.jpg"
+                alt="CS50's Introduction to Programming with Python Certificate from Harvard University"
+                loading="lazy"
+                class="cert-thumb"
+              />
+              <span class="cert-overlay-pill">Click to View</span>
+            </div>
+            <h4>CS50 Python Programming</h4>
+            <p>
+              Awarded by Harvard University upon completing nine rigorous problem sets and a capstone project under Prof. David J. Malan.
+            </p>
+          </div>
+          <div class="cert-meta-row">
+            <a
+              href="https://cs50.harvard.edu/certificates/4975616d-22f1-44ef-b454-d5aea4341974"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="cert-verify-link"
+            >
+              Verify Credential ↗
+            </a>
+            <button
+              type="button"
+              class="cert-view-btn"
+              onclick="openCert('images/cert-cs50-python.jpg', 'CS50: Introduction to Programming with Python — Harvard University')"
+            >
+              Expand
+            </button>
+          </div>
+        </div>
+
+        <!-- 2. BCG X GENAI -->
+        <div class="achievement-card">
+          <div>
+            <div class="ach-top">
+              <span class="ach-year">Sep 18, 2026</span>
+              <span class="ach-badge badge-green">BCG X &bull; FORAGE</span>
+            </div>
+            <div
+              class="cert-thumb-wrap"
+              tabindex="0"
+              role="button"
+              aria-label="View BCG X GenAI Certificate"
+              onclick="openCert('images/cert-bcg-genai.png', 'GenAI Job Simulation Certificate — BCG X & Forage')"
+              onkeydown="if(event.key==='Enter'||event.key===' ')openCert('images/cert-bcg-genai.png', 'GenAI Job Simulation Certificate — BCG X & Forage')"
+            >
+              <img
+                src="images/cert-bcg-genai.png"
+                alt="BCG X GenAI Job Simulation Certificate"
+                loading="lazy"
+                class="cert-thumb"
+              />
+              <span class="cert-overlay-pill">Click to View</span>
+            </div>
+            <h4>GenAI Job Simulation</h4>
+            <p>
+              Completed practical simulation in financial data extraction, exploratory analysis, and AI financial chatbot engineering.
+            </p>
+          </div>
+          <div class="cert-meta-row">
+            <span style="font-size: 0.72rem; color: var(--muted); font-weight: 700;">Code: 6aad33b3d1b8</span>
+            <button
+              type="button"
+              class="cert-view-btn"
+              onclick="openCert('images/cert-bcg-genai.png', 'GenAI Job Simulation Certificate — BCG X & Forage')"
+            >
+              Expand
+            </button>
+          </div>
+        </div>
+
+        <!-- 3. IBM WEB DEV -->
+        <div class="achievement-card">
+          <div>
+            <div class="ach-top">
+              <span class="ach-year">Sep 12, 2026</span>
+              <span class="ach-badge badge-blue">IBM SKILLSBUILD</span>
+            </div>
+            <div
+              class="cert-thumb-wrap"
+              tabindex="0"
+              role="button"
+              aria-label="View IBM Web Development Certificate"
+              onclick="openCert('images/cert-ibm-web-dev.png', 'Web Development Fundamentals — IBM SkillsBuild')"
+              onkeydown="if(event.key==='Enter'||event.key===' ')openCert('images/cert-ibm-web-dev.png', 'Web Development Fundamentals — IBM SkillsBuild')"
+            >
+              <img
+                src="images/cert-ibm-web-dev.png"
+                alt="IBM SkillsBuild Web Development Fundamentals Certificate"
+                loading="lazy"
+                class="cert-thumb"
+              />
+              <span class="cert-overlay-pill">Click to View</span>
+            </div>
+            <h4>Web Development Fundamentals</h4>
+            <p>
+              Earned official credential (PLAN-8749C02A78EC) covering responsive UI layout, semantic HTML architecture, and frontend standards.
+            </p>
+          </div>
+          <div class="cert-meta-row">
+            <span style="font-size: 0.72rem; color: var(--muted); font-weight: 700;">PLAN-8749C02A78EC</span>
+            <button
+              type="button"
+              class="cert-view-btn"
+              onclick="openCert('images/cert-ibm-web-dev.png', 'Web Development Fundamentals — IBM SkillsBuild')"
+            >
+              Expand
+            </button>
+          </div>
+        </div>
+
+        <!-- 4. IBM AI LITERACY -->
+        <div class="achievement-card">
+          <div>
+            <div class="ach-top">
+              <span class="ach-year">Sep 19, 2026</span>
+              <span class="ach-badge badge-blue">IBM SKILLSBUILD</span>
+            </div>
+            <div
+              class="cert-thumb-wrap"
+              tabindex="0"
+              role="button"
+              aria-label="View IBM AI Literacy Certificate"
+              onclick="openCert('images/cert-ibm-ai-literacy.png', 'AI Literacy Digital Credential — IBM SkillsBuild')"
+              onkeydown="if(event.key==='Enter'||event.key===' ')openCert('images/cert-ibm-ai-literacy.png', 'AI Literacy Digital Credential — IBM SkillsBuild')"
+            >
+              <img
+                src="images/cert-ibm-ai-literacy.png"
+                alt="IBM SkillsBuild AI Literacy Certificate"
+                loading="lazy"
+                class="cert-thumb"
+              />
+              <span class="cert-overlay-pill">Click to View</span>
+            </div>
+            <h4>AI Literacy Credential</h4>
+            <p>
+              Official credential (PLAN-1C903152880C) validating core principles of machine learning models, applications, and ethical AI deployment.
+            </p>
+          </div>
+          <div class="cert-meta-row">
+            <span style="font-size: 0.72rem; color: var(--muted); font-weight: 700;">PLAN-1C903152880C</span>
+            <button
+              type="button"
+              class="cert-view-btn"
+              onclick="openCert('images/cert-ibm-ai-literacy.png', 'AI Literacy Digital Credential — IBM SkillsBuild')"
+            >
+              Expand
+            </button>
+          </div>
+        </div>
+
+        <!-- 5. CLAUDE ACADEMY -->
+        <div class="achievement-card">
+          <div>
+            <div class="ach-top">
+              <span class="ach-year">Sep 26, 2026</span>
+              <span class="ach-badge badge-purple">CLAUDE ACADEMY</span>
+            </div>
+            <div
+              class="cert-thumb-wrap"
+              tabindex="0"
+              role="button"
+              aria-label="View Claude Academy Badge"
+              onclick="openCert('images/cert-claude-academy.png', 'AI Capabilities and Limitations — Claude Academy')"
+              onkeydown="if(event.key==='Enter'||event.key===' ')openCert('images/cert-claude-academy.png', 'AI Capabilities and Limitations — Claude Academy')"
+            >
+              <img
+                src="images/cert-claude-academy.png"
+                alt="Claude Academy AI Capabilities and Limitations Badge"
+                loading="lazy"
+                class="cert-thumb"
+              />
+              <span class="cert-overlay-pill">Click to View</span>
+            </div>
+            <h4>AI Capabilities &amp; Limitations</h4>
+            <p>
+              Course completion badge validating LLM architecture fundamentals, hallucination mitigation techniques, and prompt safety evaluation.
+            </p>
+          </div>
+          <div class="cert-meta-row">
+            <span style="font-size: 0.72rem; color: var(--muted); font-weight: 700;">Course Badge</span>
+            <button
+              type="button"
+              class="cert-view-btn"
+              onclick="openCert('images/cert-claude-academy.png', 'AI Capabilities and Limitations — Claude Academy')"
+            >
+              Expand
+            </button>
+          </div>
+        </div>
+
+        <!-- 6. CODEFORCES -->
+        <div class="achievement-card">
+          <div>
+            <div class="ach-top">
+              <span class="ach-year">2026</span>
+              <span class="ach-badge badge-orange">COMPETITIVE CODING</span>
+            </div>
+            <h4>Codeforces Active Contests</h4>
+            <p>
+              Regular competitor in rated Codeforces rounds, continually practicing advanced data structures, graph theory, and mathematical optimization.
+            </p>
+          </div>
+          <div class="cert-meta-row">
+            <a
+              href="https://codeforces.com/profile/KiraLonely"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="cert-verify-link"
+            >
+              @KiraLonely on Codeforces ↗
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 06. CONTACT ================= -->
+  <footer id="contact" class="contact-section">
+    <div class="container">
+      <div class="eyebrow">
+        <span>06. PROFESSIONAL CONTACT MECHANISMS</span>
+      </div>
+      <h2 class="section-title">CONNECT WITH ME</h2>
+      <p class="section-sub">
+        All communication channels and professional profile links are verified and publicly accessible.
+      </p>
 
       <div class="contact-grid">
-        <a class="contact-card" href="mailto:chetanyagulia05@gmail.com">
-          <div class="contact-icon">✉</div>
-          <div>
-            <div style="font-size: 0.82rem; color: var(--text-muted); text-transform: uppercase;">Professional Email</div>
-            <strong style="color: var(--text-main);">chetanyagulia05@gmail.com</strong>
-          </div>
+        <!-- 1. Email -->
+        <a href="mailto:chetanyagulia05@gmail.com" class="contact-card">
+          <span class="contact-label">Professional Email</span>
+          <span class="contact-value">chetanyagulia05@gmail.com</span>
+          <span class="contact-subtext">Direct Inquiries &amp; Opportunities</span>
         </a>
 
-        <a class="contact-card" href="https://github.com/chetanyagulia05-ops" target="_blank">
-          <div class="contact-icon">⌘</div>
-          <div>
-            <div style="font-size: 0.82rem; color: var(--text-muted); text-transform: uppercase;">GitHub Account</div>
-            <strong style="color: var(--text-main);">chetanyagulia05-ops</strong>
-          </div>
+        <!-- Mobile -->
+        <a href="tel:8168196326" class="contact-card">
+          <span class="contact-label">Mobile Number</span>
+          <span class="contact-value">8168196326</span>
+          <span class="contact-subtext">Direct Call &amp; Inquiries</span>
         </a>
 
-        <a class="contact-card" href="https://www.linkedin.com/in/chetanya-gulia" target="_blank">
-          <div class="contact-icon">in</div>
-          <div>
-            <div style="font-size: 0.82rem; color: var(--text-muted); text-transform: uppercase;">LinkedIn Profile</div>
-            <strong style="color: var(--text-main);">in/chetanya-gulia</strong>
-          </div>
+        <!-- 2. GitHub -->
+        <a
+          href="https://github.com/chetanyagulia05-ops"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="contact-card"
+        >
+          <span class="contact-label">GitHub Profile</span>
+          <span class="contact-value">@chetanyagulia05-ops</span>
+          <span class="contact-subtext">Personal &amp; Academic Projects</span>
+        </a>
+
+        <!-- 3. LinkedIn -->
+        <a
+          href="https://www.linkedin.com/in/chetanyagulia"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="contact-card"
+        >
+          <span class="contact-label">LinkedIn Profile</span>
+          <span class="contact-value">Chetanya Gulia</span>
+          <span class="contact-subtext">Professional Network &amp; Updates</span>
+        </a>
+
+        <!-- 4. Codeforces -->
+        <a
+          href="https://codeforces.com/profile/KiraLonely"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="contact-card"
+        >
+          <span class="contact-label">Codeforces</span>
+          <span class="contact-value">@KiraLonely</span>
+          <span class="contact-subtext">Algorithmic Problem Solving</span>
         </a>
       </div>
-    </section>
-  </main>
 
-  <footer>
-    <p>© 2026 Chetanya Gulia · Newton School of Technology (ADYPU, Pune) · S&amp;AI Open-Source Submission</p>
-    <p style="margin-top: 0.5rem; font-size: 0.8rem; font-family: var(--font-mono);">Portfolio Host: <a href="https://chetanyagulia05-ops.github.io">https://chetanyagulia05-ops.github.io</a></p>
+      <div class="footer-bar">
+        <div class="footer-inner">
+          <span>&copy; 2026 Chetanya Gulia &bull; B.Tech CSE AIML &bull; Newton School of Technology</span>
+          <span class="footer-right">S&amp;AI Project Portfolio</span>
+        </div>
+      </div>
+    </div>
   </footer>
+
+  <!-- CERTIFICATE LIGHTBOX MODAL (MODERN ACCESSIBLE DIALOG) -->
+  <dialog id="certDialog" class="cert-dialog" closedby="any" aria-labelledby="dialogTitle">
+    <div class="dialog-header">
+      <h3 id="dialogTitle" class="dialog-title">Certificate Inspection</h3>
+      <button
+        type="button"
+        class="dialog-close"
+        aria-label="Close certificate modal"
+        onclick="document.getElementById('certDialog').close()"
+      >
+        &times;
+      </button>
+    </div>
+    <div class="dialog-body">
+      <img id="certModalImg" src="" alt="Verified Certificate" class="dialog-img" />
+    </div>
+  </dialog>
+
+  <script>
+    const certDialog = document.getElementById('certDialog');
+    const certModalImg = document.getElementById('certModalImg');
+    const dialogTitle = document.getElementById('dialogTitle');
+
+    function openCert(src, title) {
+      certModalImg.src = src;
+      certModalImg.alt = title;
+      dialogTitle.textContent = title;
+      certDialog.showModal();
+    }
+
+    // Light-dismiss fallback for browsers without native closedby support
+    if (!('closedBy' in HTMLDialogElement.prototype)) {
+      certDialog.addEventListener('click', (event) => {
+        if (event.target !== certDialog) return;
+        const rect = certDialog.getBoundingClientRect();
+        const isContent = (
+          rect.top <= event.clientY &&
+          event.clientY <= rect.top + rect.height &&
+          rect.left <= event.clientX &&
+          event.clientX <= rect.left + rect.width
+        );
+        if (!isContent) {
+          certDialog.close();
+        }
+      });
+    }
+
+    /* ================= CINEMATIC SPATIAL ASSEMBLY ANIMATIONS ================= */
+    (() => {
+      const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (prefersReduced || !('animate' in Element.prototype)) return;
+
+      const CURVE_EASE = 'cubic-bezier(0.22, 1, 0.36, 1)';
+      const vw = Math.min(window.innerWidth || 1200, 1440);
+      const scaleDist = Math.max(0.55, vw / 1200);
+
+      /**
+       * Flies an element along a multi-waypoint curved trajectory from a distinct
+       * screen direction, sweeping around before settling at its exact resting place.
+       */
+      function spatialAssemble(el, {
+        x = 0,
+        y = 180,
+        wx1 = null,
+        wy1 = null,
+        wx2 = null,
+        wy2 = null,
+        rotate = 0,
+        scale = 0.72,
+        blur = 5,
+        duration = 1050,
+        delay = 0
+      } = {}) {
+        if (!el || el.dataset.assembled === '1') return;
+        el.dataset.assembled = '1';
+        el.style.willChange = 'transform, opacity, filter';
+
+        const sx = Math.round(x * scaleDist);
+        const sy = Math.round(y * scaleDist);
+
+        // Sweeping perpendicular arc waypoints so elements move around the screen
+        const p1x = wx1 !== null ? Math.round(wx1 * scaleDist) : Math.round(-sx * 0.28 + sy * 0.42);
+        const p1y = wy1 !== null ? Math.round(wy1 * scaleDist) : Math.round(-sy * 0.24 - sx * 0.34);
+        const p2x = wx2 !== null ? Math.round(wx2 * scaleDist) : Math.round(sx * 0.08 - sy * 0.14);
+        const p2y = wy2 !== null ? Math.round(wy2 * scaleDist) : Math.round(sy * 0.08 + sx * 0.14);
+
+        const keyframes = [
+          {
+            offset: 0,
+            opacity: 0,
+            transform: `translate3d(${sx}px, ${sy}px, 0) rotate(${rotate}deg) scale(${scale})`,
+            filter: blur ? `blur(${blur}px)` : 'none'
+          },
+          {
+            offset: 0.34,
+            opacity: 0.92,
+            transform: `translate3d(${p1x}px, ${p1y}px, 0) rotate(${(-rotate * 0.55).toFixed(2)}deg) scale(0.9)`,
+            filter: blur ? `blur(${Math.max(1, Math.round(blur * 0.35))}px)` : 'none'
+          },
+          {
+            offset: 0.68,
+            opacity: 1,
+            transform: `translate3d(${p2x}px, ${p2y}px, 0) rotate(${(rotate * 0.22).toFixed(2)}deg) scale(1.035)`,
+            filter: 'blur(0px)'
+          },
+          {
+            offset: 0.87,
+            opacity: 1,
+            transform: `translate3d(${Math.round(-p2x * 0.2)}px, ${Math.round(-p2y * 0.2)}px, 0) rotate(${(-rotate * 0.06).toFixed(2)}deg) scale(0.992)`,
+            filter: 'blur(0px)'
+          },
+          {
+            offset: 1,
+            opacity: 1,
+            transform: 'translate3d(0, 0, 0) rotate(0deg) scale(1)',
+            filter: 'blur(0px)'
+          }
+        ];
+
+        const anim = el.animate(keyframes, {
+          duration,
+          delay,
+          easing: CURVE_EASE,
+          fill: 'both'
+        });
+
+        const cleanup = () => {
+          el.style.opacity = '';
+          el.style.transform = '';
+          el.style.filter = '';
+          el.style.willChange = '';
+          anim.cancel();
+        };
+
+        anim.onfinish = cleanup;
+        anim.oncancel = () => {
+          el.style.opacity = '';
+          el.style.transform = '';
+          el.style.filter = '';
+          el.style.willChange = '';
+        };
+      }
+
+      // 8 distinct 360-degree directional flight presets (around the screen)
+      const DIRECTIONS = [
+        { x: -340, y: -180, wx1: 120,  wy1: 90,   wx2: -36, wy2: -24, rotate: -14 }, // Top-Left -> sweeps bottom-right -> lands
+        { x: 340,  y: -190, wx1: -110, wy1: 110,  wx2: 34,  wy2: -20, rotate: 14 },  // Top-Right -> sweeps bottom-left -> lands
+        { x: -380, y: 40,   wx1: 140,  wy1: -120, wx2: -30, wy2: 28,  rotate: -11 }, // Far-Left -> arcs up-right -> lands
+        { x: 380,  y: 40,   wx1: -140, wy1: -110, wx2: 30,  wy2: 28,  rotate: 11 },  // Far-Right -> arcs up-left -> lands
+        { x: -310, y: 240,  wx1: 130,  wy1: -100, wx2: -28, wy2: -22, rotate: 12 },  // Bottom-Left -> arcs up-right -> lands
+        { x: 310,  y: 240,  wx1: -130, wy1: -100, wx2: 28,  wy2: -22, rotate: -12 }, // Bottom-Right -> arcs up-left -> lands
+        { x: 20,   y: -260, wx1: -160, wy1: 80,   wx2: 42,  wy2: 18,  rotate: 9 },   // Top-Center -> swings left -> lands
+        { x: -20,  y: 260,  wx1: 160,  wy1: -80,  wx2: -42, wy2: -18, rotate: -9 }   // Bottom-Center -> swings right -> lands
+      ];
+
+      function dir(index, overrides = {}) {
+        const base = DIRECTIONS[((index % DIRECTIONS.length) + DIRECTIONS.length) % DIRECTIONS.length];
+        return { ...base, ...overrides };
+      }
+
+      // 1. Immediate Page-Load Spatial Assembly (Header + Hero flying in from all sides)
+      const logo = document.querySelector('header .logo');
+      if (logo) spatialAssemble(logo, { x: -280, y: -120, wx1: 100, wy1: 60, wx2: -20, wy2: -10, rotate: -16, scale: 0.7, duration: 920, delay: 30 });
+
+      document.querySelectorAll('header nav a').forEach((link, idx) => {
+        const d = dir(idx + 1, { scale: 0.75, blur: 3, duration: 860, delay: 70 + idx * 55 });
+        spatialAssemble(link, d);
+      });
+
+      const heroBadge = document.querySelector('.hero-badge');
+      const heroTitle = document.querySelector('.hero h1');
+      const heroIntro = document.querySelector('.hero-intro');
+      const heroPhoto = document.querySelector('.hero-photo-card');
+      const heroBtns = document.querySelectorAll('.hero-actions .btn');
+
+      if (heroBadge) spatialAssemble(heroBadge, dir(0, { duration: 960, delay: 80 }));
+      if (heroTitle) spatialAssemble(heroTitle, dir(2, { scale: 0.8, blur: 6, duration: 1060, delay: 140 }));
+      if (heroIntro) spatialAssemble(heroIntro, dir(4, { scale: 0.84, blur: 4, duration: 1020, delay: 200 }));
+      heroBtns.forEach((btn, idx) => {
+        spatialAssemble(btn, dir(idx === 0 ? 4 : idx === 1 ? 7 : 5, { scale: 0.72, duration: 980, delay: 250 + idx * 75 }));
+      });
+      if (heroPhoto) spatialAssemble(heroPhoto, dir(1, { x: 380, y: -160, wx1: -150, wy1: 120, wx2: 36, wy2: -24, rotate: 15, scale: 0.68, blur: 6, duration: 1140, delay: 130 }));
+
+      // 2. Scroll-Triggered Spatial Assembly for Sections & Cards
+      const targets = [];
+
+      function registerGroup(selector, getVector) {
+        document.querySelectorAll(selector).forEach((el, idx) => {
+          targets.push({ el, config: getVector(idx, el) });
+        });
+      }
+
+      registerGroup('.section .eyebrow, .contact-section .eyebrow', (i) =>
+        dir(i * 3 + 0, { scale: 0.82, blur: 3, duration: 840, delay: 0 })
+      );
+      registerGroup('.section .section-title, .contact-section .section-title', (i) =>
+        dir(i * 3 + 3, { scale: 0.84, blur: 5, duration: 940, delay: 60 })
+      );
+      registerGroup('.section .section-sub, .contact-section .section-sub', (i) =>
+        dir(i * 3 + 5, { scale: 0.86, blur: 3, duration: 900, delay: 110 })
+      );
+
+      registerGroup('.about-grid .card', (i) =>
+        dir(i === 0 ? 2 : 3, { duration: 1080, delay: i * 110 })
+      );
+
+      registerGroup('.skills-category-title', (i) =>
+        dir(i + 6, { scale: 0.86, blur: 3, duration: 860, delay: 40 })
+      );
+
+      registerGroup('.skill-box', (i) =>
+        dir(i, { duration: 1020, delay: (i % 3) * 85 })
+      );
+
+      registerGroup('.sai-intro-box', () =>
+        dir(2, { duration: 1040, delay: 50 })
+      );
+      registerGroup('.sai-status-card', () =>
+        dir(5, { duration: 1080, delay: 90 })
+      );
+      registerGroup('.sai-field-item', (i) =>
+        dir(i + 1, { duration: 960, delay: 120 + i * 80 })
+      );
+
+      registerGroup('.project-card', (i) =>
+        dir(i === 0 ? 2 : i === 1 ? 3 : 4, { scale: 0.78, duration: 1120, delay: 60 })
+      );
+
+      registerGroup('.project-detail-box', (i) =>
+        dir(i % 2 === 0 ? 0 : 5, { duration: 960, delay: 130 + (i % 2) * 80 })
+      );
+
+      registerGroup('.edu-block', () =>
+        dir(1, { duration: 1060, delay: 50 })
+      );
+
+      registerGroup('.achievements-heading', () =>
+        dir(2, { scale: 0.86, blur: 3, duration: 860, delay: 40 })
+      );
+
+      registerGroup('.achievement-card', (i) =>
+        dir(i + 2, { duration: 1060, delay: (i % 3) * 90 })
+      );
+
+      registerGroup('.contact-card', (i) =>
+        dir(i + 4, { duration: 980, delay: i * 80 })
+      );
+
+      registerGroup('.footer-bar', () =>
+        dir(7, { scale: 0.88, duration: 880, delay: 120 })
+      );
+
+      if ('IntersectionObserver' in window) {
+        const vh = window.innerHeight || document.documentElement.clientHeight;
+        const configMap = new WeakMap();
+
+        const observer = new IntersectionObserver((entries, obs) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting || entry.boundingClientRect.top < 0) {
+              const cfg = configMap.get(entry.target);
+              spatialAssemble(entry.target, cfg);
+              obs.unobserve(entry.target);
+            }
+          });
+        }, {
+          threshold: 0.05,
+          rootMargin: '0px 0px -20px 0px'
+        });
+
+        targets.forEach(({ el, config }) => {
+          const rect = el.getBoundingClientRect();
+          if (rect.top < vh * 0.94) {
+            spatialAssemble(el, config);
+          } else {
+            el.style.opacity = '0';
+            configMap.set(el, config);
+            observer.observe(el);
+          }
+        });
+      }
+    })();
+  </script>
 
 </body>
 </html>
